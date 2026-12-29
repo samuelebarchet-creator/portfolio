@@ -48,7 +48,7 @@ const ldJson = {
       url: URL,
       name: TITLE,
       description: DESCRIPTION,
-      dateModified: '2026-11-12',
+      dateModified: '2026-12-29',
       about: [
         { '@type': 'Thing', name: 'Social Media Manager Belluno' },
         { '@type': 'Thing', name: 'Consulente Social Media Belluno' },

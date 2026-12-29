@@ -4,6 +4,7 @@ import LocalServicePage, { type LocalServiceContent } from '@/components/LocalSe
 
 const content: LocalServiceContent = {
   path: '/belluno/meta-ads',
+  updated: '2026-12-29',
   title: 'Meta Ads a Belluno: campagne Facebook e Instagram',
   description:
     'Campagne Meta Ads a Belluno: Facebook e Instagram a pagamento per aziende e attività della provincia, con obiettivi chiari e un report mensile leggibile.',

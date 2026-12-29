@@ -79,6 +79,10 @@ ${articles}
 
 ${works}
 
+## Versioni in testo semplice
+
+Ogni articolo e ogni caso studio è disponibile anche in Markdown: basta aggiungere .md all'indirizzo, per esempio https://www.samuelebarchet.com/thinking/geo-vs-seo.md
+
 ## Informazioni legali
 
 Barchet Samuele — P.IVA 01275710257 — Regime forfettario — Sedico (BL), Italia

@@ -179,7 +179,7 @@ export default function CollabGrid({ featured = false }: { featured?: boolean } 
               className="group inline-flex items-center gap-3 font-condensed uppercase text-sm tracking-[0.2em] text-green border-b-2 border-orange/60 hover:border-orange pb-1 transition-colors duration-300"
               style={{ fontFamily: 'var(--font-barlow-condensed)' }}
             >
-              Tutti gli {projects.length} lavori
+              Tutti i {projects.length} lavori
               <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden className="transition-transform duration-300 group-hover:translate-x-1">
                 <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
               </svg>

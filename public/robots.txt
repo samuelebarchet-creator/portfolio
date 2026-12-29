@@ -1,22 +1,27 @@
+# Tutti i crawler sono ammessi, compresi quelli dei sistemi AI.
 User-agent: *
 Allow: /
 
-User-agent: GPTBot
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
+# Ricerca AI
+User-agent: OAI-SearchBot
+User-agent: Claude-SearchBot
 User-agent: PerplexityBot
+User-agent: Amazonbot
 Allow: /
 
-User-agent: Google-Extended
+# Lettura di una pagina su richiesta di un utente
+User-agent: ChatGPT-User
+User-agent: Claude-User
+User-agent: Perplexity-User
 Allow: /
 
+# Addestramento e uso dei contenuti per l'AI
+User-agent: GPTBot
+User-agent: ClaudeBot
 User-agent: CCBot
-Allow: /
-
-User-agent: anthropic-ai
+User-agent: Meta-ExternalAgent
+User-agent: Google-Extended
+User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://www.samuelebarchet.com/sitemap.xml

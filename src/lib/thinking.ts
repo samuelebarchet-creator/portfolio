@@ -6,6 +6,8 @@ export type ThinkingPost = {
   category: string;
   readTime: string;
   date: string;
+  /** Data dell'ultima modifica sostanziale (ISO), se diversa dalla pubblicazione. */
+  updated?: string;
   content: string;
   heroImage?: string;
   heroImageMobile?: string;
@@ -21,6 +23,7 @@ export const thinkingPosts: ThinkingPost[] = [
     category: 'Social Media',
     readTime: '6 min',
     date: '2026-09-15',
+    updated: '2026-12-29',
     content: `Chi gestisce una palestra, in quasi tutti i casi, fa marketing con due leve: lo sconto sull'iscrizione e il volantino. Funziona, ma ha un limite chiaro: attira chi cerca il prezzo più basso, non chi cerca quella palestra specifica. Con All Fit, catena di palestre tra Belluno, Sedico e Trichiana (con un quarto club a Ponte di Piave, aperto a ottobre 2026), abbiamo lavorato sul problema opposto: costruire un motivo per scegliere All Fit che non fosse il prezzo.
 
 ## Il posizionamento prima del contenuto
@@ -93,6 +96,7 @@ Il progetto completo è nel [case study 3D Axis](/projects/3d-axis). Per un'atti
     category: 'Digital Marketing',
     readTime: '7 min',
     date: '2026-06-20',
+    updated: '2026-12-29',
     content: `Scenario tipico: spendi 500 euro al mese su Meta, i risultati sono deludenti, e la soluzione che ti viene proposta è aumentare il budget. Metti altri 200 euro. I risultati migliorano un po', ma non abbastanza. Metti altri 300. A quel punto stai spendendo mille euro al mese per numeri che dovrebbero costarti la metà.
 
 **Il problema non è il budget.** Il problema è che il budget stai amplificando qualcosa che non funziona.
@@ -256,9 +260,10 @@ Se vuoi capire come integrare la GEO nella tua strategia di comunicazione, parti
     category: 'AI & Marketing',
     readTime: '5 min',
     date: '2026-06-15',
-    content: `Negli ultimi due anni, una nuova sigla ha iniziato a circolare nel mondo del marketing digitale: GEO. Generative Engine Optimization.
+    updated: '2026-12-29',
+    content: `La SEO serve a farsi trovare nei risultati di Google. La GEO (Generative Engine Optimization) serve a farsi citare o nominare nelle risposte di ChatGPT, Perplexity e Gemini. Non sono alternative: quando un'AI cerca sul web, prima recupera le pagine con una ricerca e poi sceglie quali usare. Chi non viene trovato non può essere citato.
 
-Se stai lavorando sulla visibilità online della tua azienda e non hai ancora sentito parlare di GEO, questo articolo è per te.
+Qui trovi le differenze pratiche, cosa è stato misurato finora e da dove conviene partire.
 
 ## Cosa significa SEO (e cosa non è più sufficiente)
 
@@ -297,7 +302,7 @@ Le differenze pratiche:
 
 ## Cosa conta per la GEO
 
-I modelli AI selezionano le fonti da citare sulla base di fattori che la SEO tradizionale non considera:
+Il funzionamento interno dei modelli non è pubblico, quindi si può misurare l'esito, non vedere l'algoritmo. Queste sono le aree su cui ha senso lavorare:
 
 **Presenza esterna coerente.** Menzioni su LinkedIn, articoli di settore, interviste, Wikipedia. I modelli "conoscono" il web che hanno visto durante il training e aggiornano periodicamente.
 
@@ -306,6 +311,20 @@ I modelli AI selezionano le fonti da citare sulla base di fattori che la SEO tra
 **Struttura dei contenuti.** FAQ chiare, dati strutturati (schema.org), definizioni. I modelli preferiscono fonti facili da leggere e sintetizzare.
 
 **Specificità e autorevolezza.** Un articolo che approfondisce davvero un tema ha più probabilità di essere citato rispetto a contenuti superficiali ottimizzati solo per keyword.
+
+## Citazione e menzione non sono la stessa cosa
+
+**Citazione**: l'AI usa una tua pagina come fonte e la collega. Può portare una visita. Si lavora su contenuti verificabili e accessibili.
+
+**Menzione**: l'AI nomina la tua azienda nel testo. Ti fa entrare fra le alternative considerate. Si lavora su reputazione e fonti esterne.
+
+Un'azienda poco nota può essere citata come fonte senza essere consigliata come marca. Prima di iniziare conviene decidere quale delle due serve.
+
+## Cosa è stato misurato finora
+
+- Aggiungere fonti, citazioni testuali e statistiche a una pagina ne ha aumentato la visibilità fino al 40% in un esperimento controllato ([Aggarwal et al., 2023](https://arxiv.org/abs/2311.09735)). L'effetto cambia secondo il settore.
+- Su 75.000 marchi, le menzioni su altri siti sono più legate alla presenza nelle AI Overviews (0,664) rispetto ai link in entrata (0,218) ([Ahrefs, 2025](https://ahrefs.com/blog/ai-overview-brand-correlation/)). È una correlazione: non dimostra che le menzioni siano la causa.
+- Le risposte cambiano da una prova all'altra: per misurare la visibilità di un marchio servono almeno 7 ripetizioni per domanda ([Schulte et al., 2026](https://arxiv.org/abs/2604.07585), preprint).
 
 ## SEO e GEO insieme: non un'alternativa
 
@@ -601,9 +620,10 @@ La definizione del tono di voce fa parte del lavoro che svolgo nella [Brand Stra
     category: 'AI & Marketing',
     readTime: '5 min',
     date: '2026-06-16',
-    content: `Prova un esperimento. Apri ChatGPT e chiedigli di consigliarti un'azienda nel tuo settore, nella tua città. Leggi la risposta.
+    updated: '2026-12-29',
+    content: `Per comparire nelle risposte di ChatGPT servono tre cose, in quest'ordine: un sito che i suoi bot possano leggere, pagine con risposte dirette e dati verificabili, e altri siti che parlino di te. Nessuna garantisce il risultato, ma sono le aree su cui puoi intervenire.
 
-Se la tua azienda non compare, hai appena visto in pratica il problema che migliaia di PMI italiane non sanno ancora di avere.
+Per capire da dove parti, apri ChatGPT e chiedigli di consigliarti un'azienda del tuo settore nella tua città. Fallo più volte: le risposte cambiano.
 
 ## Perché succede
 
@@ -617,25 +637,36 @@ Se il tuo brand non è mai stato descritto in modo chiaro da fonti che il modell
 
 Non puoi "pagare" per apparire in una risposta di ChatGPT come fai con gli Ads su Google. Ma puoi influenzare in modo concreto la probabilità di essere citato.
 
-**1. Scrivi una pagina "Chi siamo" che risponda a domande precise.** Non una descrizione generica ("siamo leader nel settore da 20 anni"), ma fatti verificabili: cosa fai esattamente, per chi, dove operi, da quando. I modelli AI privilegiano informazioni concrete e verificabili rispetto al linguaggio marketing vago.
+**1. Controlla che i bot possano entrare.** Nel file robots.txt del sito non devono essere bloccati OAI-SearchBot (la ricerca di ChatGPT), ChatGPT-User, PerplexityBot e Claude-SearchBot. Il testo principale deve essere già nella pagina, non caricato dopo via JavaScript. È il primo passo: se una pagina non si legge, il resto non serve.
 
-**2. Aggiungi dati strutturati (schema.org) al tuo sito.** Markup come Organization, LocalBusiness, FAQPage aiutano i sistemi automatici (sia i crawler di Google sia quelli usati per addestrare e aggiornare i modelli AI) a interpretare correttamente chi sei e cosa offri.
+**2. Scrivi una pagina "Chi siamo" che risponda a domande precise.** Non una descrizione generica ("siamo leader nel settore da 20 anni"), ma fatti verificabili: cosa fai esattamente, per chi, dove operi, da quando. I modelli AI privilegiano informazioni concrete e verificabili rispetto al linguaggio marketing vago.
 
-**3. Costruisci una sezione FAQ reale.** Le domande frequenti, scritte in modo naturale e con risposte dirette, sono uno dei formati che i modelli generativi "leggono" più facilmente quando devono sintetizzare informazioni su un'azienda.
+**3. Aggiungi dati strutturati (schema.org) al tuo sito.** Markup come Organization, LocalBusiness, FAQPage aiutano i sistemi automatici (sia i crawler di Google sia quelli usati per addestrare e aggiornare i modelli AI) a interpretare correttamente chi sei e cosa offri.
 
-**4. Cura le menzioni esterne.** Una scheda Google Business completa, un profilo LinkedIn aggiornato, articoli o interviste su testate di settore, una pagina Wikipedia (se applicabile). Ogni fonte esterna coerente aumenta la probabilità che il tuo brand venga "riconosciuto" come affidabile.
+**4. Costruisci una sezione FAQ reale.** Le domande frequenti, scritte in modo naturale e con risposte dirette, sono uno dei formati che i modelli generativi "leggono" più facilmente quando devono sintetizzare informazioni su un'azienda.
 
-**5. Sii specifico, non generico.** "Agenzia di marketing a Belluno" è una frase che potrebbe scrivere chiunque. "Consulente che ha seguito 9 brand in settori diversi, dall'inclusione sociale all'e-commerce" è una frase che descrive un'identità riconoscibile. I modelli AI tendono a citare fonti con un profilo distintivo, non intercambiabile.
+**5. Cura le menzioni esterne.** Una scheda Google Business completa, un profilo LinkedIn aggiornato, articoli o interviste su testate di settore, una pagina Wikipedia (se applicabile). Su 75.000 marchi analizzati da Ahrefs, le menzioni su altri siti sono il fattore più legato alla presenza nelle AI Overviews di Google: una correlazione, non una prova, ma indica dove guardare.
+
+**6. Sii specifico, non generico.** "Agenzia di marketing a Belluno" è una frase che potrebbe scrivere chiunque. "Consulente che ha seguito 9 brand in settori diversi, dall'inclusione sociale all'e-commerce" è una frase che descrive un'identità riconoscibile. I modelli AI tendono a citare fonti con un profilo distintivo, non intercambiabile.
 
 ## Quanto tempo ci vuole
 
-Non è un interruttore che si accende. ChatGPT e gli altri modelli aggiornano periodicamente la loro "conoscenza" del web, non in tempo reale. Lavorando con costanza su contenuti e presenza esterna, i primi segnali si vedono di solito in due o tre mesi.
+Non c'è un tempo garantito, e diffida di chi te lo promette. Le modifiche al sito si fanno in poche settimane; le AI con ricerca web le vedono quando rileggono le pagine. Quello che un modello ha imparato in addestramento cambia invece solo con i suoi aggiornamenti. La presenza su fonti esterne è la parte più lenta.
 
 ## Come misurarlo
 
 La parte più trascurata: quasi nessuno controlla sistematicamente come viene descritto dai motori AI. Per questo nel 2026 ho lavorato nel founding team di **[Citation Rate](https://citationrate.com)**, nato proprio per monitorare nel tempo la "citation rate" di un brand, ovvero quanto spesso, in che contesto e con quale precisione viene citato da ChatGPT, Perplexity e Gemini.
 
-Senza una misurazione, lavori al buio: non sai se i cambiamenti che fai stanno funzionando o non stanno avendo alcun effetto.
+Puoi iniziare anche senza strumenti, con un metodo semplice:
+
+- Scrivi 5-10 domande che farebbe un tuo cliente, senza il nome della tua azienda, e non cambiarle più.
+- Ripeti ogni domanda almeno 7 volte per ogni AI: è il minimo consigliato da uno studio dell'Università di San Gallo.
+- Segna quante volte compari, in che posizione, chi viene nominato al posto tuo e quali fonti usa l'AI.
+- Rifai la prova dopo qualche settimana e ignora gli scarti piccoli.
+
+## E llms.txt?
+
+È un file che offre alle AI una guida al sito in testo semplice. Gli studi che ho usato per la tesi non ne dimostrano un effetto sulla visibilità. Si può aggiungere, costa poco, ma viene dopo tutto il resto.
 
 ## Il punto
 
@@ -650,6 +681,8 @@ Se vuoi capire come applicare questi principi alla tua azienda, guarda la sezion
 - [Overview of OpenAI crawlers](https://platform.openai.com/docs/bots), documentazione OpenAI su GPTBot e OAI-SearchBot
 - [AI features and your website](https://developers.google.com/search/docs/appearance/ai-features), Google Search Central
 - [GEO: Generative Engine Optimization](https://arxiv.org/abs/2311.09735), Aggarwal et al. (arXiv, 2023)
+- [An Analysis of AI Overview Brand Visibility Factors](https://ahrefs.com/blog/ai-overview-brand-correlation/), Ahrefs (2025)
+- [Don't Measure Once: Measuring Visibility in AI Search](https://arxiv.org/abs/2604.07585), Schulte, Bleeker e Kaufmann (preprint, 2026)
 - [Schema.org](https://schema.org/), il vocabolario dei dati strutturati
 - [IndexNow](https://www.indexnow.org/), il protocollo per segnalare subito le pagine nuove a Bing e agli altri motori`,
   },

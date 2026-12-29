@@ -4,6 +4,7 @@ import LocalServicePage, { type LocalServiceContent } from '@/components/LocalSe
 
 const content: LocalServiceContent = {
   path: '/belluno/valbelluna',
+  updated: '2026-12-29',
   title: 'Social media e marketing a Sedico e in Valbelluna',
   description:
     'Social media, comunicazione e campagne per aziende e attività di Sedico, Santa Giustina, Borgo Valbelluna e Limana. Un consulente che lavora in Valbelluna.',

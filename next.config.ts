@@ -35,6 +35,12 @@ const nextConfig: NextConfig = {
       },
     ];
   },
+  async rewrites() {
+    return [
+      { source: '/thinking/:slug.md', destination: '/md/thinking/:slug' },
+      { source: '/projects/:slug.md', destination: '/md/projects/:slug' },
+    ];
+  },
   async headers() {
     return [
       {

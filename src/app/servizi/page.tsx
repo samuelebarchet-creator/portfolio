@@ -27,7 +27,7 @@ const ldJson = {
       "name": "Strategia Digitale, AI Marketing e GEO Optimization — Samuele Barchet",
       "url": "https://www.samuelebarchet.com/servizi",
       "description": "Strategia Digitale, AI Marketing, GEO Optimization e Formazione AI per aziende. Consulenza su misura per brand e organizzazioni in Italia.",
-      "dateModified": "2026-06-15",
+      "dateModified": "2026-12-29",
       "about": [
         { "@type": "Thing", "name": "Strategia Digitale" },
         { "@type": "Thing", "name": "AI Marketing" },
@@ -117,7 +117,7 @@ export default function ServiziPage() {
             className="text-ink-dim leading-relaxed"
             style={{ fontFamily: 'var(--font-barlow)', fontSize: 'clamp(1rem, 1.3vw, 1.15rem)' }}
           >
-            Lavoro con aziende, professionisti e organizzazioni che hanno qualcosa di importante da offrire ma hanno bisogno di una strategia più chiara per comunicarlo. Opero principalmente tra Milano e Belluno, e da remoto in tutta Italia.{' '}
+            Lavoro con aziende, professionisti e organizzazioni che hanno qualcosa di importante da offrire ma hanno bisogno di una strategia più chiara per comunicarlo. Opero principalmente tra <Link href="/milano" className="text-green underline underline-offset-2 hover:no-underline">Milano</Link> e <Link href="/belluno" className="text-green underline underline-offset-2 hover:no-underline">Belluno</Link>, e da remoto in tutta Italia.{' '}
             <Link href="/about" className="text-green underline underline-offset-2 hover:no-underline">Scopri chi sono</Link> o guarda i{' '}
             <Link href="/lavori" className="text-green underline underline-offset-2 hover:no-underline">lavori realizzati</Link>.
           </p>

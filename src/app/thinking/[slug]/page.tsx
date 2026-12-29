@@ -21,13 +21,14 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: `${post.title} — Samuele Barchet`,
     description,
-    alternates: { canonical: url },
+    alternates: { canonical: url, types: { 'text/markdown': `${url}.md` } },
     openGraph: {
       title: post.title,
       description,
       url,
       type: 'article',
       publishedTime: post.date,
+      modifiedTime: post.updated ?? post.date,
       authors: ['Samuele Barchet'],
       images: [{ url: ogImage, width: 1200, height: 630, alt: post.title }],
     },
@@ -137,7 +138,7 @@ export default async function ThinkingPostPage({ params }: { params: Promise<{ s
         description: post.excerpt,
         image: post.heroImage ? `https://www.samuelebarchet.com${post.heroImage}` : 'https://www.samuelebarchet.com/about/samuele.jpg',
         datePublished: post.date,
-        dateModified: post.date,
+        dateModified: post.updated ?? post.date,
         author: { '@type': 'Person', '@id': 'https://www.samuelebarchet.com/#person', name: 'Samuele Barchet' },
         publisher: {
           '@type': 'Organization',
@@ -222,7 +223,7 @@ export default async function ThinkingPostPage({ params }: { params: Promise<{ s
               className="font-condensed font-bold uppercase text-bg/80 text-xs tracking-[0.35em]"
               style={{ fontFamily: 'var(--font-barlow-condensed)' }}
             >
-              {formatDate(post.date)}
+              {formatDate(post.date)}{post.updated ? ` · aggiornato il ${formatDate(post.updated)}` : ''}
             </span>
             <span className="w-px h-3 bg-bg/30" aria-hidden />
             <span

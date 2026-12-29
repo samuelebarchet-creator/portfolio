@@ -48,7 +48,7 @@ const ldJson = {
       name: 'Social Media e Marketing Digitale a Belluno — Samuele Barchet',
       description:
         'Social media, comunicazione e marketing digitale per aziende e attività della provincia di Belluno, con le basi per l’AI.',
-      dateModified: '2026-11-12',
+      dateModified: '2026-12-29',
       about: [
         { '@type': 'Thing', name: 'Social Media Belluno' },
         { '@type': 'Thing', name: 'Marketing Digitale Belluno' },
@@ -260,7 +260,7 @@ export default function BellunoPage() {
                   Oggi seguo brand e organizzazioni in tutta Italia, ma una parte del mio lavoro è dedicata alle realtà bellunesi: <strong className="font-semibold text-ink">PMI, attività locali, associazioni no-profit</strong> e brand che operano tra le Dolomiti e il Veneto.
                 </p>
                 <p className="text-ink-dim leading-relaxed" style={{ fontFamily: 'var(--font-barlow)', fontSize: '1.05rem' }}>
-                  Il mio punto di differenza non è essere &quot;l&apos;agenzia locale&quot;. È partire da <strong className="font-semibold text-ink">strategia e tono di voce</strong> prima di aprire il calendario dei post, e guardare già avanti: a come l&apos;intelligenza artificiale cambierà il modo in cui i clienti cercano e scelgono un&apos;attività.
+                  Il mio punto di differenza non è essere &quot;l&apos;agenzia locale&quot;. È partire da <strong className="font-semibold text-ink">strategia e tono di voce</strong>{' '}prima di aprire il calendario dei post, e guardare già avanti: a come l&apos;intelligenza artificiale cambierà il modo in cui i clienti cercano e scelgono un&apos;attività.
                 </p>
               </div>
             </div>

@@ -14,6 +14,8 @@ export type CaseCard = { name: string; tag: string; desc: string; href: string }
 
 export type LocalServiceContent = {
   path: string;
+  /** Data reale dell'ultima modifica ai contenuti (ISO). */
+  updated?: string;
   title: string;
   description: string;
   breadcrumb: string;
@@ -46,7 +48,7 @@ export function buildLocalServiceLd(c: LocalServiceContent) {
         url,
         name: c.title,
         description: c.description,
-        dateModified: '2026-11-12',
+        dateModified: c.updated ?? '2026-11-12',
         about: c.about.map((name) => ({ '@type': 'Thing', name })),
         ...(c.mentions ? { mentions: c.mentions.map((name) => ({ '@type': 'Thing', name })) } : {}),
         author: { '@id': `${BASE}/#person` },

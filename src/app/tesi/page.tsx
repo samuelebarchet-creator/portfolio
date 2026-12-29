@@ -51,7 +51,7 @@ const ldJson = {
       name: TITLE,
       description: DESCRIPTION,
       mainEntity: { '@id': `${URL}#thesis` },
-      dateModified: '2026-11-19',
+      dateModified: '2026-12-29',
       author: { '@id': 'https://www.samuelebarchet.com/#person' },
       breadcrumb: {
         '@type': 'BreadcrumbList',

@@ -14,12 +14,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const thinkingUrls = thinkingPosts.map((p) => ({
     url: `${BASE}/thinking/${p.slug}`,
-    lastModified: new Date(p.date),
+    lastModified: new Date(p.updated ?? p.date),
     changeFrequency: 'yearly' as const,
     priority: 0.65,
   }));
 
-  const latestPost = new Date(Math.max(...thinkingPosts.map((p) => new Date(p.date).getTime())));
+  const latestPost = new Date(Math.max(...thinkingPosts.map((p) => new Date(p.updated ?? p.date).getTime())));
 
   return [
     { url: BASE,                    lastModified: new Date('2026-12-29'), changeFrequency: 'monthly', priority: 1.0 },
