@@ -59,7 +59,7 @@ export const about = {
   stats: [
     { value: '5', label: 'Anni nel marketing' },
     { value: '20+', label: 'Progetti realizzati' },
-    { value: '8', label: 'Brand seguiti' },
+    { value: '9', label: 'Brand seguiti' },
     { value: '4M+', label: 'Visualizzazioni generate' },
   ],
 };

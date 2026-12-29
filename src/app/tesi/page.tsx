@@ -133,7 +133,7 @@ export default function TesiPage() {
               </p>
               <p className="text-ink-dim leading-relaxed" style={body}>
                 È un lavoro di analisi della letteratura e delle rilevazioni disponibili, con fonti consultate fino a settembre 2026, che distingue sempre la ricerca accademica dai dati prodotti da operatori commerciali. L&apos;ultimo capitolo aggiunge un&apos;applicazione esplorativa sul framework di misurazione di{' '}
-                <a href="https://www.citationrate.com" target="_blank" rel="noopener noreferrer" className="text-green underline underline-offset-2 hover:no-underline">Citation Rate</a>, piattaforma del cui team faccio parte: una posizione dichiarata nella tesi, che presenta anche il risultato meno favorevole.
+                <a href="https://www.citationrate.com" target="_blank" rel="noopener noreferrer" className="text-green underline underline-offset-2 hover:no-underline">Citation Rate</a>, piattaforma del cui team facevo parte quando ho scritto la tesi: una posizione dichiarata nella tesi, che presenta anche il risultato meno favorevole.
               </p>
             </div>
           </div>

@@ -13,7 +13,7 @@ export const services: Service[] = [
     title: 'Strategia Digitale',
     subtitle: 'Una direzione chiara prima di qualsiasi strumento',
     description:
-      'Prima di parlare di contenuti, social o campagne, serve capire **chi sei, cosa ti rende diverso** e quale spazio vuoi occupare nella mente delle persone.\n\nInsieme definiamo il **posizionamento del brand**, il piano di comunicazione e la strategia che guiderà tutte le attività future. Ho seguito **8 brand in settori diversi**: dall\'e-commerce all\'inclusione sociale, dal no-profit al B2B. E ogni progetto inizia da qui.',
+      'Prima di parlare di contenuti, social o campagne, serve capire **chi sei, cosa ti rende diverso** e quale spazio vuoi occupare nella mente delle persone.\n\nInsieme definiamo il **posizionamento del brand**, il piano di comunicazione e la strategia che guiderà tutte le attività future. Ho seguito **9 brand in settori diversi**: dall\'e-commerce all\'inclusione sociale, dal no-profit al B2B. E ogni progetto inizia da qui.',
     deliverables: [
       'Analisi competitiva e di mercato',
       'Brand positioning',
@@ -45,7 +45,7 @@ export const services: Service[] = [
     title: 'GEO Optimization',
     subtitle: 'Essere trovati da Google, ChatGPT e i nuovi motori AI',
     description:
-      'La **GEO (Generative Engine Optimization)** ottimizza la presenza di un brand nelle risposte degli strumenti AI: ChatGPT, Perplexity, Gemini, Google AI Overview.\n\nMentre la SEO ti fa trovare su Google, la GEO ti fa **citare e consigliare dalle AI**, dove sempre più persone cercano informazioni e scelgono i brand. Faccio parte del founding team di **[Citation Rate](https://citationrate.com)**, lo strumento che misura questa visibilità in modo sistematico.',
+      'La **GEO (Generative Engine Optimization)** ottimizza la presenza di un brand nelle risposte degli strumenti AI: ChatGPT, Perplexity, Gemini, Google AI Overview.\n\nMentre la SEO ti fa trovare su Google, la GEO ti fa **citare e consigliare dalle AI**, dove sempre più persone cercano informazioni e scelgono i brand. Nel 2026 ho fatto parte del founding team di **[Citation Rate](https://citationrate.com)**, strumento che misura questa visibilità, e alla GEO ho dedicato la tesi magistrale.',
     deliverables: [
       'Audit SEO e GEO',
       'Struttura dati schema.org',

@@ -8,7 +8,7 @@ import { WarpShadow } from '@/components/ui/warp-shadow';
 
 export const metadata: Metadata = {
   title: 'Progetti di Brand Strategy e Comunicazione — Samuele Barchet',
-  description: "Progetti di brand strategy e comunicazione digitale: Braghe's, Programma Formula, RC Ricambi, Citation Rate, Crossabili, Vyst.",
+  description: "Progetti di brand strategy e comunicazione digitale: Braghe's, Programma Formula, RC Ricambi, All Fit, Giamper, CROSSabili, VYST.",
   alternates: { canonical: 'https://www.samuelebarchet.com/lavori' },
   openGraph: {
     title: 'Progetti di Brand Strategy e Comunicazione — Samuele Barchet',
@@ -28,8 +28,8 @@ export default function LavoriPage() {
         "@id": "https://www.samuelebarchet.com/lavori",
         "name": "Progetti di Brand Strategy e Comunicazione — Samuele Barchet",
         "url": "https://www.samuelebarchet.com/lavori",
-        "description": "Progetti di brand strategy e comunicazione digitale: Braghe's, Programma Formula, RC Ricambi, Citation Rate, Crossabili, Vyst.",
-        "dateModified": "2026-06-12",
+        "description": "Progetti di brand strategy e comunicazione digitale: Braghe's, Programma Formula, RC Ricambi, All Fit, Giamper, CROSSabili, VYST.",
+        "dateModified": "2026-12-29",
         "about": { "@type": "Thing", "name": "Brand Strategy e Digital Marketing" },
         "mentions": [
           { "@type": "Thing", "name": "Meta Ads" },

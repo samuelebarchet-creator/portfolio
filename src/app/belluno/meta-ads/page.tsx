@@ -10,7 +10,7 @@ const content: LocalServiceContent = {
   breadcrumb: 'Meta Ads a Belluno',
   serviceType: ['Meta Ads', 'Facebook Ads', 'Instagram Ads', 'Advertising locale'],
   about: ['Meta Ads Belluno', 'Facebook Ads Belluno', 'Instagram Ads Belluno', 'Pubblicità sui social Belluno'],
-  mentions: ['Meta Platforms', 'Facebook', 'Instagram', 'YouTube Ads', 'All Fit', 'Provincia di Belluno'],
+  mentions: ['Meta Platforms', 'Facebook', 'Instagram', 'All Fit', 'Provincia di Belluno'],
   eyebrow: 'Meta Ads',
   h1: 'Campagne Meta Ads a Belluno',
   lead:
@@ -40,21 +40,16 @@ const content: LocalServiceContent = {
       { title: 'Creatività che sembrano vostre', body: 'Testi e video coerenti con il vostro tono di voce. Volti e luoghi riconoscibili funzionano meglio di immagini da catalogo.' },
       { title: 'Report mensile leggibile', body: 'Quanto avete speso, cosa ha portato, cosa cambiamo. Niente metriche di vanità: costo per contatto e risultati reali.' },
     ],
-    note: (
-      <>
-        In una delle campagne che ho seguito il costo per contatto è sceso del <strong className="font-semibold text-ink">73% rispetto al benchmark</strong>. Non è una promessa: è quello che succede quando messaggio, pubblico e obiettivo sono allineati.
-      </>
-    ),
   },
   proof: {
-    h2: 'Campagne fatte qui',
+    h2: 'Un caso del territorio',
     body: (
       <>
-        Per <strong className="font-semibold text-ink">All Fit</strong>, palestre tra Belluno e Treviso, gestisco campagne Meta e YouTube Ads su tre obiettivi distinti (farsi conoscere, raccogliere contatti, legame con il territorio), con il monitoraggio dei dati di Meta e Google Analytics.
+        Per <strong className="font-semibold text-ink">All Fit</strong>, palestre tra Belluno e Treviso, ho lavorato su messaggi e creatività per tre obiettivi distinti (farsi conoscere, raccogliere contatti, legame con il territorio), in coordinamento con chi gestisce le campagne.
       </>
     ),
     cards: [
-      { name: 'All Fit', tag: 'Fitness · Belluno e Treviso', desc: 'Meta e YouTube Ads su tre obiettivi, contenuti video e materiali OOH.', href: '/projects/allfit' },
+      { name: 'All Fit', tag: 'Fitness · Belluno e Treviso', desc: 'Messaggi e creatività per tre obiettivi, contenuti video e materiali OOH.', href: '/projects/allfit' },
       { name: 'Marketing per una palestra', tag: 'Articolo · Caso del territorio', desc: 'Posizionamento, tono di voce e contenuti nel caso All Fit.', href: '/thinking/marketing-palestra-belluno-caso-allfit' },
       { name: 'Campagne Meta che non convertono', tag: 'Articolo · Advertising', desc: 'Dove si rompe la catena, prima ancora del budget.', href: '/thinking/meta-ads-non-convertono' },
     ],
@@ -66,7 +61,7 @@ const content: LocalServiceContent = {
   },
   faqs: [
     { q: 'Quanto budget serve per partire?', a: 'Dipende dall’obiettivo e dall’area. Per un’attività locale si può partire con un budget contenuto e aumentarlo solo quando i numeri dicono che la campagna funziona.' },
-    { q: 'Gestisci anche Google Ads o YouTube?', a: 'Il centro sono Facebook e Instagram. Per All Fit gestisco anche campagne YouTube Ads; per Google Ads valutiamo caso per caso.' },
+    { q: 'Gestisci anche Google Ads o YouTube?', a: 'Il centro sono Facebook e Instagram. Per Google Ads e YouTube valutiamo caso per caso.' },
     { q: 'In quanto tempo si vedono i risultati?', a: 'I primi dati utili arrivano in poche settimane: servono per capire quali messaggi e pubblici funzionano. Le ottimizzazioni vere si fanno mese dopo mese.' },
   ],
   related: [

@@ -101,7 +101,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'programma-formula',
-    year: '2025',
+    year: '2026',
     company: 'Programma Formula',
     role: 'Social Media Manager & Content Strategist',
     focus: 'Concept e tono della campagna',
@@ -130,13 +130,13 @@ export const projects: Project[] = [
     slug: 'citation-rate',
     year: '2026',
     company: 'Citation Rate',
-    role: 'Founding team & Backend Developer',
-    focus: 'Founding team: misurare la visibilità dei brand nelle AI',
+    role: 'Founding team & Backend Developer (2026)',
+    focus: 'Sviluppo di AVI: misurare la visibilità dei brand nelle AI',
     description: 'Sviluppo SaaS: uno dei sistemi interni della suite di controllo.',
     metaDescription: 'Sviluppo SaaS per Citation Rate, piattaforma per la visibilità dei brand nei sistemi AI: sviluppo di AVI, uno dei sistemi della suite di controllo.',
     tag: 'AI · SaaS · Sviluppo',
     fullDescription:
-      "Citation Rate è una **piattaforma SaaS focalizzata sulla visibilità dei brand nei sistemi di intelligenza artificiale** (ChatGPT, Perplexity, Google AI Overview) e nei nuovi ecosistemi di ricerca che stanno ridefinendo come le persone trovano informazioni e scelgono i brand. Il mio contributo è stato sul lato **sviluppo**: ho lavorato alla costruzione di **uno dei due sistemi interni della suite di controllo**, l'**AVI**, il modulo che **recupera e struttura le informazioni dal sito citationrate.com** per alimentare le analisi della piattaforma. Un lavoro tecnico su **raccolta dati, integrazione e affidabilità del sistema**, all'intersezione tra **intelligenza artificiale, dati e prodotto SaaS**.",
+      "Citation Rate è una **piattaforma SaaS focalizzata sulla visibilità dei brand nei sistemi di intelligenza artificiale** (ChatGPT, Perplexity, Google AI Overview) e nei nuovi ecosistemi di ricerca che stanno ridefinendo come le persone trovano informazioni e scelgono i brand. Nel 2026 ho fatto parte del founding team, fino a dicembre. Il mio contributo è stato sul lato **sviluppo**: ho lavorato alla costruzione di **uno dei due sistemi interni della suite di controllo**, l'**AVI**, il modulo che **recupera e struttura le informazioni dal sito citationrate.com** per alimentare le analisi della piattaforma. Un lavoro tecnico su **raccolta dati, integrazione e affidabilità del sistema**, all'intersezione tra **intelligenza artificiale, dati e prodotto SaaS**.",
     deliverables: [
       'Sviluppo di un sistema interno della suite (AVI)',
       'Recupero e strutturazione dei dati da citationrate.com',
@@ -145,7 +145,6 @@ export const projects: Project[] = [
     ],
     results: [],
     color: '#1A3A6B',
-    logoSrc: '/logos/vyst.png',
     links: {
       website: 'https://www.citationrate.com/',
       instagram: 'https://www.instagram.com/citationrate',
@@ -170,7 +169,10 @@ export const projects: Project[] = [
       'Comunicazione eventi e progetti',
       'Supporto alla crescita organica',
     ],
-    results: [],
+    results: [
+      'CROSSabili Show 2025: 1,77 milioni di impression e 546.000 persone raggiunte tra Facebook, Instagram e YouTube (organico e a pagamento)',
+      'CROSSabili Show 2026: 1,19 milioni di visualizzazioni e 440.000 persone raggiunte sui social',
+    ],
     color: '#3D5C35',
     logoSrc: '/logos/crossabili.png',
     images: [
@@ -217,25 +219,28 @@ export const projects: Project[] = [
     slug: 'allfit',
     year: '2026',
     company: 'All Fit',
-    role: 'Social Media Manager & Referente Comunicazione',
+    role: 'Marketing Manager esterno (da gennaio 2027), prima referente comunicazione',
     focus: 'Posizionamento, tono di voce e lancio di un nuovo club',
-    description: 'Palestre tra Belluno e Treviso: strategia, contenuti e paid media come referente di comunicazione.',
+    description: 'Palestre tra Belluno e Treviso: strategia, contenuti e lancio di un nuovo club, in rapporto diretto con la proprietà.',
     seoTitle: 'Marketing per palestre a Belluno: il caso All Fit',
-    metaDescription: 'Comunicazione per All Fit, catena di palestre tra Belluno e Treviso: posizionamento, contenuti video, Meta Ads, YouTube Ads e materiali OOH.',
+    metaDescription: 'Comunicazione per All Fit, catena di palestre tra Belluno e Treviso: posizionamento, contenuti video, lancio di un nuovo club e materiali OOH.',
     tag: 'Fitness · Local Business',
     fullDescription:
-      "All Fit è una catena di palestre tra Belluno e Treviso: Belluno, Sedico, Trichiana e il nuovo club di Ponte di Piave (TV). Come **referente di comunicazione**, gestisco l'intero flusso — strategia, produzione contenuti, copy, paid media e materiali OOH — in rapporto diretto con la proprietà. Il lavoro parte dal posizionamento **\"Accessibile, non low cost\"**, con un tono di voce anti-scusa e incoraggiante e un sistema visivo dark-first con giallo acido. Include il coordinamento di formati ricorrenti (talking-head con il founder, interviste agli istruttori), la strategia paid su tre obiettivi distinti, e il lancio del quarto club con meccanica promozionale dedicata.",
+      "All Fit è una catena di palestre tra Belluno e Treviso: Belluno, Sedico, Trichiana e il nuovo club di Ponte di Piave (TV). Dal 2026 ne curo la comunicazione: strategia, contenuti, copy e materiali OOH, in rapporto diretto con la proprietà e in coordinamento con chi gestisce le campagne. **Da gennaio 2027 sono il marketing manager esterno.** Il lavoro parte dal posizionamento **\"Accessibile, non low cost\"**, con un tono di voce anti-scusa e incoraggiante e un sistema visivo dark-first con giallo acido. Include il coordinamento di formati ricorrenti (talking-head con il founder, interviste agli istruttori), messaggi e creatività distinti per i tre obiettivi delle campagne, e il lancio del quarto club, aperto a ottobre 2026, con una meccanica promozionale dedicata.",
     deliverables: [
       'Brand positioning e tone of voice',
       'Sistema visivo dark-first (Bebas Neue / Acumin Pro)',
       'Produzione contenuti social ricorrenti e rotazione editoriale mensile',
       'Copywriting e sceneggiatura video strutturata',
       'Strategia e produzione lancio nuovo club (Ponte di Piave)',
-      'Gestione Meta Ads e YouTube Ads su tre obiettivi (awareness, lead gen, local belonging)',
-      'Monitoraggio dati via Supermetrics (Meta Ads + GA4)',
+      'Messaggi e creatività per le campagne su tre obiettivi (awareness, lead gen, local belonging)',
+      'Lettura dei dati di Instagram, Facebook e sito (GA4)',
       'Materiali OOH: grafica bus e led wall',
     ],
-    results: [],
+    results: [
+      '1,35 milioni di visualizzazioni su Instagram dal 12 settembre al 28 dicembre 2026',
+      'Il reel più visto del periodo: 68.000 visualizzazioni, 48.000 persone raggiunte e 666 condivisioni',
+    ],
     color: '#F1E116',
     logoSrc: '/logos/allfit.png',
     instagramEmbeds: [
@@ -260,6 +265,30 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: 'giamper',
+    year: '2026',
+    company: 'Giamper',
+    role: 'LinkedIn & Content Strategist',
+    focus: 'Presenza LinkedIn in inglese per il mercato DACH',
+    description: 'Distributore bellunese di componenti elettronici: LinkedIn in inglese per Germania, Austria e Svizzera.',
+    metaDescription: 'LinkedIn B2B per Giamper, distributore di componenti elettronici di Belluno: piano editoriale, testi in inglese e pubblicazione per il mercato DACH.',
+    tag: 'B2B · Elettronica',
+    fullDescription:
+      "Giamper distribuisce **componenti elettronici ed elettromeccanici da Belluno** da oltre 35 anni. Nel 2026 l'azienda ha aperto ai mercati di **Germania, Austria e Svizzera** e ha scelto LinkedIn per farsi conoscere. Il lavoro parte da una differenza concreta: Giamper non compete su prezzo o ampiezza di catalogo, ma sulla **reattività e su una persona che prende in carico il problema**. Chi legge è un ingegnere o un responsabile acquisti, quindi il tono è tecnico e senza frasi da pubblicità. Curo piano editoriale, testi in inglese e pubblicazione, in un progetto coordinato da Daniil Kopiev.",
+    deliverables: [
+      'Piano editoriale mensile',
+      'Testi in inglese per la pagina aziendale e i profili del team',
+      'Programmazione e pubblicazione su LinkedIn',
+      'Racconto di fiere ed eventi di settore',
+      'Monitoraggio delle interazioni e report',
+    ],
+    results: [],
+    color: '#5B8DB8',
+    links: {
+      website: 'https://www.giamper.com/',
+    },
+  },
+  {
     slug: '3d-axis',
     year: '2026',
     company: '3D Axis',
@@ -269,7 +298,7 @@ export const projects: Project[] = [
     metaDescription: 'Social e Content Strategy per 3D Axis, rivenditore di stampanti 3D: Instagram e Facebook, copywriting, piano editoriale B2C, B2B e scuole, report mensili.',
     tag: 'E-commerce · Retail',
     fullDescription:
-      "3D Axis è un rivenditore italiano di stampanti 3D con più punti vendita fisici e vendita online su scala nazionale. Mi occupo della gestione end-to-end di Instagram e Facebook: dall'ideazione dei contenuti — spesso a partire da note vocali o appunti informali — fino alla copy finale pronta per la pubblicazione, con un tone of voice preciso: **\"makers before sellers\"**, diretto, caldo, non commerciale. La pianificazione editoriale copre sia il pubblico B2C (maker privati) sia i segmenti B2B e scuole, con un focus dedicato su carta del docente e bonus docenti. Il lavoro include anche il customer care sui social e la reportistica mensile delle performance.",
+      "3D Axis è un rivenditore italiano di stampanti 3D con più punti vendita fisici e vendita online su scala nazionale. Da giugno a dicembre 2026 mi sono occupato della gestione end-to-end di Instagram e Facebook: dall'ideazione dei contenuti — spesso a partire da note vocali o appunti informali — fino alla copy finale pronta per la pubblicazione, con un tone of voice preciso: **\"makers before sellers\"**, diretto, caldo, non commerciale. La pianificazione editoriale copriva sia il pubblico B2C (maker privati) sia i segmenti B2B e scuole, con un focus dedicato su carta del docente e bonus docenti. Il lavoro includeva anche il customer care sui social e la reportistica mensile delle performance.",
     deliverables: [
       'Strategia social e produzione contenuti Instagram/Facebook',
       'Copywriting: script video, caption, carousel',

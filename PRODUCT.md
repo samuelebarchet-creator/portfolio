@@ -20,7 +20,7 @@ Successo = chi ha già sentito parlare di Samuele esce dal sito con fiducia conf
 
 ## Positioning
 
-**Brand strategist prima di tutto.** Posizionamento, identità e tono di voce vengono prima di qualsiasi strumento ("strategia prima, poi social, advertising e contenuti, nell'ordine giusto"). AI marketing, GEO e formazione sono strumenti e servizi a valle della strategia, non il titolo. Avere fondato Citationrate è una prova di competenza, non l'identità del sito.
+**Brand strategist prima di tutto.** Posizionamento, identità e tono di voce vengono prima di qualsiasi strumento ("strategia prima, poi social, advertising e contenuti, nell'ordine giusto"). AI marketing, GEO e formazione sono strumenti e servizi a valle della strategia, non il titolo. Il lavoro in Citation Rate (founding team nel 2026, concluso a dicembre) è una prova di competenza, non l'identità del sito.
 
 Confermato il 2026-11-18 (dopo un confronto con una proposta GEO-first): il posizionamento resta brand strategist + social e comunicazione per il territorio. La GEO/AI Visibility è una competenza reale (Citation Rate, tesi magistrale su GEO/AI) da usare come prova di competenza e servizio aggiuntivo, non come identità principale.
 
@@ -49,9 +49,9 @@ Elemento non copiabile: radici reali nel territorio (Belluno / Milano) e casi co
 
 ## Evidence on Hand
 
-- 8 progetti con caso studio in `src/lib/projects.ts`: Braghe's, RC – Ricambi per Carrozzine, Programma Formula, Citation Rate, CROSSabili, VYST, All Fit, 3D Axis. Le immagini sono in `public/projects/`.
+- 9 progetti con caso studio in `src/lib/projects.ts`: Braghe's, RC – Ricambi per Carrozzine, Programma Formula, Citation Rate, CROSSabili, VYST, All Fit, Giamper, 3D Axis. Le immagini sono in `public/projects/`.
 - 3 testimonianze reali (`src/components/Testimonials.tsx`): Mattia Cattapan (Crossabili / Sedut SRL), Alessandro Pellizzer (Vyst), Daniil Kopiev (Advertising Manager).
-- Numeri nel copy (`src/lib/about.ts`, `services.ts`): 7+ anni, 20+ progetti, 8 brand seguiti, 4M+ visualizzazioni, fino a 120.000 persone raggiunte con un singolo post, −73% CPL rispetto al benchmark (confermato dall'autore il 2026-11-12). Sono dichiarazioni dell'autore: non modificarle né aggiungerne altre senza conferma.
+- Numeri nel copy (`src/lib/about.ts`, `services.ts`): 5 anni, 20+ progetti, 9 brand seguiti, 4M+ visualizzazioni (CROSSabili Show 2025 e 2026 più All Fit su Instagram, set-dic 2026), fino a 120.000 persone raggiunte con un singolo post. Il −73% CPL è stato tolto il 2026-12-29: non era documentato. Sono dichiarazioni dell'autore: non modificarle né aggiungerne altre senza conferma.
 - Non esistono: prezzi pubblici, premi, citazioni stampa, loghi di clienti oltre a quelli elencati. Non inventarli.
 
 ## Product Principles

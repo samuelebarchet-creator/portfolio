@@ -41,7 +41,7 @@ const content: LocalServiceContent = {
     h2: 'Un caso della valle: All Fit',
     body: (
       <>
-        All Fit ha palestre a Belluno, Sedico e Trichiana. Come referente della comunicazione curo posizionamento, contenuti social e video con istruttori e titolare, campagne Meta e YouTube Ads e i materiali fuori dai social, come la grafica sull&apos;autobus della linea Belluno–Trichiana. Lo racconto nel{' '}
+        All Fit ha palestre a Belluno, Sedico e Trichiana. Come referente della comunicazione curo posizionamento, contenuti social e video con istruttori e titolare e i materiali fuori dai social, come la grafica sull&apos;autobus della linea Belluno–Trichiana. Lo racconto nel{' '}
         <Link href="/thinking/marketing-palestra-belluno-caso-allfit" className="text-green underline underline-offset-2 hover:no-underline">
           caso All Fit
         </Link>

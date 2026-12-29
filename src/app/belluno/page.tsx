@@ -267,9 +267,9 @@ export default function BellunoPage() {
 
             <div className="flex flex-col justify-center gap-0 lg:pt-4">
               {[
-                { value: '8', label: 'Brand seguiti in settori diversi' },
+                { value: '9', label: 'Brand seguiti in settori diversi' },
                 { value: '2023', label: 'Anno di inizio attività freelance' },
-                { value: 'GEO', label: 'Founding team di Citation Rate' },
+                { value: 'GEO', label: 'Tesi magistrale e lavoro sul campo' },
               ].map(({ value, label }, i) => (
                 <div
                   key={label}
@@ -519,7 +519,7 @@ export default function BellunoPage() {
                 {
                   name: 'All Fit',
                   tag: 'Fitness · Belluno e Treviso',
-                  desc: 'Palestre a Belluno, Sedico e Trichiana (più Ponte di Piave, TV): posizionamento, tono di voce, contenuti social e video, campagne Meta e YouTube Ads.',
+                  desc: 'Palestre a Belluno, Sedico e Trichiana (più Ponte di Piave, TV): posizionamento, tono di voce, contenuti social e video, lancio del nuovo club.',
                   slug: 'allfit',
                 },
                 {
@@ -529,10 +529,10 @@ export default function BellunoPage() {
                   slug: 'braghes',
                 },
                 {
-                  name: 'RC Ricambi Carrozzine',
-                  tag: 'E-commerce · Accessibilità',
-                  desc: 'E-commerce di ricambi per carrozzine. Strategia di comunicazione e crescita digitale per un mercato di nicchia ad alta specificità tecnica.',
-                  slug: 'rc-ricambi',
+                  name: 'Giamper',
+                  tag: 'B2B · Elettronica',
+                  desc: 'Distributore di componenti elettronici di Belluno: piano editoriale, testi in inglese e pubblicazione su LinkedIn per Germania, Austria e Svizzera.',
+                  slug: 'giamper',
                 },
                 {
                   name: 'CROSSabili',

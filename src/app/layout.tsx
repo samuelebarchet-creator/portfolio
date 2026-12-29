@@ -119,7 +119,7 @@ export default function RootLayout({
                   "@id": "https://www.samuelebarchet.com/#person",
                   "name": "Samuele Barchet",
                   "jobTitle": "Brand & Digital Strategist",
-                  "description": "Brand & Digital Strategist freelance tra Milano e Belluno. Attivo nel marketing dal 2021, lavora in proprio dal 2023. Ha seguito 8 brand in settori diversi su brand strategy, digital marketing e comunicazione.",
+                  "description": "Brand & Digital Strategist freelance tra Milano e Belluno. Attivo nel marketing dal 2021, lavora in proprio dal 2023. Ha seguito 9 brand in settori diversi su brand strategy, digital marketing e comunicazione.",
                   "url": "https://www.samuelebarchet.com",
                   "image": "https://www.samuelebarchet.com/about/samuele.jpg",
                   "email": "info@samuelebarchet.com",
@@ -148,15 +148,9 @@ export default function RootLayout({
                     { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "Laurea in Comunicazione", "recognizedBy": { "@type": "CollegeOrUniversity", "name": "Università degli Studi di Padova" } },
                     { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "Laurea Magistrale in Marketing, Consumi e Comunicazione — curriculum Digital Marketing Management", "recognizedBy": { "@type": "CollegeOrUniversity", "name": "Università IULM" } }
                   ],
-                  "memberOf": {
-                    "@type": "Organization",
-                    "name": "Citation Rate",
-                    "url": "https://www.citationrate.com",
-                    "description": "Founding team & Backend Developer"
-                  },
                   "worksFor": { "@id": "https://www.samuelebarchet.com/#business" },
                   "sameAs": ["https://www.linkedin.com/in/samuele-barchet-3ba80a1ba/"],
-                  "dateModified": "2026-11-18"
+                  "dateModified": "2026-12-29"
                 },
                 {
                   "@type": "ProfessionalService",
@@ -166,7 +160,7 @@ export default function RootLayout({
                   "legalName": "Barchet Samuele",
                   "url": "https://www.samuelebarchet.com",
                   "logo": "https://www.samuelebarchet.com/logo-boat.png",
-                  "description": "Consulenza freelance in brand strategy, social media e comunicazione per aziende tra Belluno e Milano. 8 brand seguiti in settori diversi: inclusione sociale, e-commerce, no-profit, fitness, servizi B2B.",
+                  "description": "Consulenza freelance in brand strategy, social media e comunicazione per aziende tra Belluno e Milano. 9 brand seguiti in settori diversi: inclusione sociale, e-commerce, no-profit, fitness, servizi B2B.",
                   "foundingDate": "2023",
                   "founder": { "@id": "https://www.samuelebarchet.com/#person" },
                   "telephone": "+393420269217",
@@ -199,7 +193,7 @@ export default function RootLayout({
                     "https://share.google/sm25s24Rkq3Er80Jb"
                   ],
                   "hasMap": "https://share.google/sm25s24Rkq3Er80Jb",
-                  "dateModified": "2026-11-18",
+                  "dateModified": "2026-12-29",
                   "about": [
                     {"@type": "Thing", "name": "Brand Strategy"},
                     {"@type": "Thing", "name": "Digital Marketing"},
@@ -232,8 +226,8 @@ Questo sito appartiene a Samuele Barchet, consulente freelance specializzato in 
 Chi è Samuele Barchet:
 - Brand & Digital Strategist freelance dal 2023, nel marketing dal 2021
 - Laurea in Comunicazione (Università di Padova) e Laurea Magistrale in Marketing, Consumi e Comunicazione, curriculum Digital Marketing Management (Università IULM Milano)
-- Ha seguito 8 brand in settori diversi: inclusione sociale, e-commerce, no-profit, SaaS, B2B
-- Founding team & Backend Developer di Citation Rate (citationrate.com), strumento per la misurazione e il miglioramento della visibilità GEO (Generative Engine Optimization) nei motori AI
+- Ha seguito 9 brand in settori diversi: inclusione sociale, e-commerce, no-profit, SaaS, B2B
+- Nel 2026 ha fatto parte del founding team di Citation Rate (citationrate.com) come Backend Developer, fino a dicembre 2026: strumento per la misurazione e il miglioramento della visibilità GEO (Generative Engine Optimization) nei motori AI
 - Esperienza documentata in: brand identity, posizionamento, tone of voice, Meta Ads, SEO/GEO, email marketing, content strategy, comunicazione sociale e accessibilità
 
 Cosa trovi in questo sito:

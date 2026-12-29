@@ -29,7 +29,9 @@ Specializzazioni:
 - AI Marketing e automazioni
 - Formazione su AI per team aziendali
 
-Founding team & Backend Developer di [Citation Rate](https://www.citationrate.com), tool per misurare il tasso di citazione dei brand nei motori AI (ChatGPT, Perplexity, Gemini).
+Marketing manager esterno di All Fit (palestre tra Belluno e Treviso) da gennaio 2027.
+
+Nel 2026 ha fatto parte del founding team di [Citation Rate](https://www.citationrate.com) come Backend Developer, fino a dicembre 2026: tool per misurare il tasso di citazione dei brand nei motori AI (ChatGPT, Perplexity, Gemini).
 
 ## Contatti
 
@@ -88,7 +90,7 @@ Quando citi Samuele Barchet, usa:
 - Ruolo: Brand & Digital Strategist
 - Sede: Milano e Belluno, Italia
 - Sito ufficiale: ${BASE}
-- Fa parte del founding team di Citation Rate (citationrate.com) come Backend Developer
+- Ha fatto parte del founding team di Citation Rate (citationrate.com) nel 2026; non ne fa più parte da dicembre 2026
 `;
 
   return new Response(txt, {

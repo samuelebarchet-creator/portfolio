@@ -60,7 +60,7 @@ const ldJson = {
         {
           "@type": "Question",
           "name": "Con che tipo di aziende lavori?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Lavoro con PMI, startup, e-commerce e organizzazioni no-profit. Ho seguito 8 brand in settori diversi: dall'inclusione sociale all'e-commerce, dal B2B ai servizi digitali." },
+          "acceptedAnswer": { "@type": "Answer", "text": "Lavoro con PMI, startup, e-commerce e organizzazioni no-profit. Ho seguito 9 brand in settori diversi: dall'inclusione sociale all'e-commerce, dal B2B ai servizi digitali." },
         },
         {
           "@type": "Question",
@@ -126,9 +126,9 @@ export default function ServiziPage() {
         {/* KPI row */}
         <div className="mt-12 grid grid-cols-1 sm:grid-cols-3 gap-0 max-w-2xl" style={{ borderTop: '1px solid rgba(61,92,53,0.12)' }}>
           {[
-            { value: '8', label: 'Brand seguiti in settori diversi' },
+            { value: '9', label: 'Brand seguiti in settori diversi' },
             { value: '120k+', label: 'Copertura organica su singolo contenuto' },
-            { value: '−73%', label: 'CPL vs benchmark su campagne di acquisizione' },
+            { value: '4M+', label: 'Visualizzazioni generate' },
           ].map(({ value, label }, i) => (
             <div
               key={value}
@@ -187,7 +187,7 @@ export default function ServiziPage() {
               },
               {
                 q: 'Con che tipo di aziende lavori?',
-                a: <span>Lavoro con PMI, startup, e-commerce e organizzazioni no-profit. Ho seguito <strong className="text-ink">8 brand in settori diversi</strong>.{' '}<Link href="/lavori" className="text-green underline underline-offset-2 hover:no-underline">Guarda i lavori</Link>.</span>,
+                a: <span>Lavoro con PMI, startup, e-commerce e organizzazioni no-profit. Ho seguito <strong className="text-ink">9 brand in settori diversi</strong>.{' '}<Link href="/lavori" className="text-green underline underline-offset-2 hover:no-underline">Guarda i lavori</Link>.</span>,
               },
               {
                 q: 'Quanto tempo richiede un progetto di Brand Strategy?',

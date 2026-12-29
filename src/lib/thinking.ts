@@ -21,7 +21,7 @@ export const thinkingPosts: ThinkingPost[] = [
     category: 'Social Media',
     readTime: '6 min',
     date: '2026-09-15',
-    content: `Chi gestisce una palestra, in quasi tutti i casi, fa marketing con due leve: lo sconto sull'iscrizione e il volantino. Funziona, ma ha un limite chiaro: attira chi cerca il prezzo più basso, non chi cerca quella palestra specifica. Con All Fit, catena di palestre tra Belluno, Sedico e Trichiana (con un quarto club in apertura a Ponte di Piave), abbiamo lavorato sul problema opposto: costruire un motivo per scegliere All Fit che non fosse il prezzo.
+    content: `Chi gestisce una palestra, in quasi tutti i casi, fa marketing con due leve: lo sconto sull'iscrizione e il volantino. Funziona, ma ha un limite chiaro: attira chi cerca il prezzo più basso, non chi cerca quella palestra specifica. Con All Fit, catena di palestre tra Belluno, Sedico e Trichiana (con un quarto club a Ponte di Piave, aperto a ottobre 2026), abbiamo lavorato sul problema opposto: costruire un motivo per scegliere All Fit che non fosse il prezzo.
 
 ## Il posizionamento prima del contenuto
 
@@ -35,7 +35,7 @@ Nel fitness locale, il contenuto che funziona meglio non è quello patinato, è 
 
 ## Il paid media non sostituisce la strategia, la amplifica
 
-Per il lancio del quarto club (Ponte di Piave) abbiamo strutturato le campagne Meta e YouTube su tre obiettivi distinti, non uno generico "fai vedere il post a più gente possibile": local awareness (far sapere che sta aprendo), lead gen pre-apertura (raccogliere contatti prima che apra), local belonging (far sentire la community esistente parte del progetto). **Tre obiettivi diversi richiedono creatività diverse**: usare lo stesso contenuto per tutti e tre è lo spreco di budget più comune che vedo nelle PMI locali. Il monitoraggio via Supermetrics (incrociando Meta Ads e GA4) serve proprio a capire quale dei tre sta effettivamente portando risultati, non solo impressioni.
+Per il lancio del quarto club (Ponte di Piave) le campagne Meta e YouTube sono state impostate su tre obiettivi distinti, non uno generico "fai vedere il post a più gente possibile": local awareness (far sapere che sta aprendo), lead gen pre-apertura (raccogliere contatti prima che apra), local belonging (far sentire la community esistente parte del progetto). **Tre obiettivi diversi richiedono creatività diverse**: usare lo stesso contenuto per tutti e tre è lo spreco di budget più comune che vedo nelle PMI locali. Il monitoraggio via Supermetrics (incrociando Meta Ads e GA4) serve proprio a capire quale dei tre sta effettivamente portando risultati, non solo impressioni.
 
 ## Anche l'offline ha bisogno di un concept, non solo di uno spazio
 
@@ -143,7 +143,7 @@ Il percorso dall'inserzione alla conversione deve essere *fluido*, coerente, sen
 
 Una volta che hai un messaggio preciso, l'obiettivo giusto e una landing page che converte, allora il budget diventa una leva reale. Puoi aumentarlo con ragionevole certezza che i risultati scalino in modo proporzionale.
 
-Ho lavorato su una campagna di lead generation dove il costo per lead era quasi tre volte il benchmark di settore. Non abbiamo aumentato il budget. Abbiamo riscritto il copy, cambiato il formato (da statico a video breve di 15 secondi), allineato la landing page al messaggio dell'inserzione. Il CPL è sceso del 73% in sei settimane, con lo stesso identico budget di partenza.
+Prima di aumentarlo, però, conviene provare tre modifiche a parità di spesa: riscrivere il copy, cambiare formato (per esempio da immagine statica a video breve di 15 secondi) e allineare la landing page al messaggio dell'inserzione. Se il costo per lead scende, sai che il problema non era il budget.
 
 **L'efficienza non viene dai soldi. Viene dalla coerenza tra messaggio, creatività e destinazione.**
 
@@ -232,7 +232,7 @@ Non serve rivoluzionare tutto dall'oggi al domani. Serve capire dove si è e cos
 
 ## Citationrate: lavorare su questo dall'interno
 
-È il motivo per cui da gennaio 2026 faccio parte del founding team di **[Citation Rate](https://citationrate.com)**: dare alle aziende uno strumento concreto per misurare e migliorare la propria visibilità nei motori generativi.
+È il motivo per cui nel 2026 ho fatto parte del founding team di **[Citation Rate](https://citationrate.com)**: dare alle aziende uno strumento concreto per misurare e migliorare la propria visibilità nei motori generativi.
 
 Il nome dice tutto: non basta essere online, bisogna essere *citati*. La citation rate, ovvero la frequenza con cui un brand viene menzionato nelle risposte AI, è diventata una metrica che chi fa marketing non può più ignorare.
 
@@ -625,7 +625,7 @@ Non puoi "pagare" per apparire in una risposta di ChatGPT come fai con gli Ads s
 
 **4. Cura le menzioni esterne.** Una scheda Google Business completa, un profilo LinkedIn aggiornato, articoli o interviste su testate di settore, una pagina Wikipedia (se applicabile). Ogni fonte esterna coerente aumenta la probabilità che il tuo brand venga "riconosciuto" come affidabile.
 
-**5. Sii specifico, non generico.** "Agenzia di marketing a Belluno" è una frase che potrebbe scrivere chiunque. "Consulente che ha seguito 8 brand in settori diversi, dall'inclusione sociale all'e-commerce" è una frase che descrive un'identità riconoscibile. I modelli AI tendono a citare fonti con un profilo distintivo, non intercambiabile.
+**5. Sii specifico, non generico.** "Agenzia di marketing a Belluno" è una frase che potrebbe scrivere chiunque. "Consulente che ha seguito 9 brand in settori diversi, dall'inclusione sociale all'e-commerce" è una frase che descrive un'identità riconoscibile. I modelli AI tendono a citare fonti con un profilo distintivo, non intercambiabile.
 
 ## Quanto tempo ci vuole
 
@@ -633,7 +633,7 @@ Non è un interruttore che si accende. ChatGPT e gli altri modelli aggiornano pe
 
 ## Come misurarlo
 
-La parte più trascurata: quasi nessuno controlla sistematicamente come viene descritto dai motori AI. Per questo faccio parte del founding team di **[Citation Rate](https://citationrate.com)**, nato proprio per monitorare nel tempo la "citation rate" di un brand, ovvero quanto spesso, in che contesto e con quale precisione viene citato da ChatGPT, Perplexity e Gemini.
+La parte più trascurata: quasi nessuno controlla sistematicamente come viene descritto dai motori AI. Per questo nel 2026 ho lavorato nel founding team di **[Citation Rate](https://citationrate.com)**, nato proprio per monitorare nel tempo la "citation rate" di un brand, ovvero quanto spesso, in che contesto e con quale precisione viene citato da ChatGPT, Perplexity e Gemini.
 
 Senza una misurazione, lavori al buio: non sai se i cambiamenti che fai stanno funzionando o non stanno avendo alcun effetto.
 
