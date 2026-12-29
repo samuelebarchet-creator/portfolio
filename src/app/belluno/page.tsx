@@ -5,12 +5,12 @@ import Contact from '@/components/Contact';
 import { WarpShadow } from '@/components/ui/warp-shadow';
 
 export const metadata: Metadata = {
-  title: 'Social Media e Marketing Digitale a Belluno — Samuele Barchet',
+  title: 'Social Media Manager e Marketing a Belluno — Samuele Barchet',
   description:
-    'Social media, comunicazione e marketing digitale a Belluno: strategia, contenuti e campagne per aziende e attività della provincia, dalle Dolomiti a Feltre.',
+    'Social media manager e consulente marketing freelance a Belluno: strategia, contenuti e campagne per aziende e attività della provincia, da Feltre al Cadore.',
   alternates: { canonical: 'https://www.samuelebarchet.com/belluno' },
   openGraph: {
-    title: 'Social Media e Marketing Digitale a Belluno — Samuele Barchet',
+    title: 'Social Media Manager e Marketing a Belluno — Samuele Barchet',
     description:
       'Social media e comunicazione per le aziende della provincia di Belluno: prima la strategia, poi contenuti e campagne.',
     url: 'https://www.samuelebarchet.com/belluno',
@@ -24,6 +24,14 @@ const TOWNS = [
 ];
 
 const FAQS = [
+  {
+    q: 'Quanto costa un social media manager a Belluno?',
+    a: 'In Italia un freelance costa indicativamente tra 300 e 1.500 € al mese, un’agenzia da circa 2.000 € (Cronoshare, gennaio 2026). Dipende da canali, contenuti, video e campagne. Dopo una prima call gratuita vi mando una proposta scritta, con attività e prezzo.',
+  },
+  {
+    q: 'Meglio un consulente freelance o un’agenzia?',
+    a: 'Con un freelance parlate con chi fa il lavoro, e di solito costa meno. Un’agenzia conviene quando servono molte figure insieme, per esempio video, sito e grafica in grandi volumi. Per una piccola o media attività spesso basta un consulente che coordini anche i fornitori.',
+  },
   {
     q: 'Vi occupate solo di social media?',
     a: 'Il centro sono social e comunicazione: strategia, tono di voce, contenuti e campagne Meta Ads. Intorno ci sono sito, SEO locale e, per chi vuole guardare avanti, l’intelligenza artificiale applicata al marketing.',
@@ -45,7 +53,7 @@ const ldJson = {
       '@type': 'WebPage',
       '@id': 'https://www.samuelebarchet.com/belluno',
       url: 'https://www.samuelebarchet.com/belluno',
-      name: 'Social Media e Marketing Digitale a Belluno — Samuele Barchet',
+      name: 'Social Media Manager e Marketing a Belluno — Samuele Barchet',
       description:
         'Social media, comunicazione e marketing digitale per aziende e attività della provincia di Belluno, con le basi per l’AI.',
       dateModified: '2026-12-29',
@@ -86,7 +94,7 @@ const ldJson = {
       ],
       serviceType: ['Social Media Management', 'Comunicazione aziendale', 'Marketing Digitale', 'Meta Ads', 'Strategia Digitale', 'AI Marketing'],
       founder: { '@id': 'https://www.samuelebarchet.com/#person' },
-    },,
+    },
     {
       '@type': 'FAQPage',
       mainEntity: FAQS.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
@@ -111,6 +119,16 @@ const services = [
     title: 'Presenza online e SEO locale',
     body: 'Sito, scheda Google e contenuti pensati per farsi trovare da chi cerca un’attività come la vostra in provincia.',
   },
+];
+
+/* Le domande da cui parte chi cerca aiuto, ognuna con la pagina che risponde. */
+const needs = [
+  { need: 'Abbiamo i social, ma non portano clienti', answer: 'Social media manager: strategia, piano editoriale e contenuti', href: '/belluno/social-media' },
+  { need: 'Vogliamo più contatti in poco tempo', answer: 'Campagne Meta Ads su Facebook e Instagram', href: '/belluno/meta-ads' },
+  { need: 'Chi ci cerca su Google trova gli altri', answer: 'SEO locale e scheda Google', href: '/belluno/seo-locale' },
+  { need: 'ChatGPT consiglia i concorrenti', answer: 'GEO: farsi citare dalle AI', href: '/belluno/geo' },
+  { need: 'Vogliamo usare l’AI in azienda', answer: 'Formazione pratica per il team', href: '/belluno/formazione-ai' },
+  { need: 'Vogliamo capire prima quanto si spende', answer: 'Guida ai costi di un social media manager', href: '/thinking/quanto-costa-social-media-manager' },
 ];
 
 const reasons = [
@@ -191,8 +209,8 @@ export default function BellunoPage() {
                 className="mt-8 text-bg/70 leading-relaxed max-w-xl"
                 style={{ fontFamily: 'var(--font-barlow)', fontSize: 'clamp(1rem, 1.3vw, 1.1rem)' }}
               >
-                Aiuto aziende e attività della provincia di Belluno a comunicare in modo chiaro sui social e online:
-                prima la strategia, poi contenuti e campagne. Nell&apos;ordine giusto.
+                Sono Samuele Barchet, social media manager e consulente marketing freelance. Aiuto aziende e attività
+                della provincia di Belluno a comunicare in modo chiaro: prima la strategia, poi contenuti e campagne.
               </p>
               <div className="mt-10 flex flex-wrap gap-6">
                 <Link
@@ -294,6 +312,32 @@ export default function BellunoPage() {
                 </div>
               ))}
             </div>
+          </div>
+        </section>
+
+        {/* ── Da dove partire ───────────────────────────────────────────────── */}
+        <section className="w-full px-8 md:px-20 py-24">
+          <div className="max-w-6xl mx-auto">
+            <h2
+              className="font-display font-black italic text-ink leading-tight mb-10"
+              style={{ fontFamily: 'var(--font-playfair)', fontSize: 'clamp(1.8rem, 3.5vw, 3rem)', letterSpacing: '-0.02em' }}
+            >
+              Da dove volete partire?
+            </h2>
+            <ul style={{ borderTop: '1px solid rgba(61,92,53,0.15)' }}>
+              {needs.map(({ need, answer, href }) => (
+                <li key={href} style={{ borderBottom: '1px solid rgba(61,92,53,0.15)' }}>
+                  <Link href={href} className="group grid grid-cols-1 md:grid-cols-2 gap-2 md:gap-16 py-6">
+                    <span className="font-display font-black italic text-ink leading-snug group-hover:text-green transition-colors duration-300" style={{ fontFamily: 'var(--font-playfair)', fontSize: 'clamp(1.15rem, 1.7vw, 1.4rem)' }}>
+                      {need}
+                    </span>
+                    <span className="text-ink-dim leading-relaxed underline underline-offset-4 decoration-green/40 group-hover:decoration-green" style={{ fontFamily: 'var(--font-barlow)', fontSize: '1.05rem' }}>
+                      {answer}
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 
@@ -399,16 +443,19 @@ export default function BellunoPage() {
                 { title: 'Social media a Belluno', desc: 'Strategia, contenuti e gestione dei social della vostra attività.', href: '/belluno/social-media' },
                 { title: 'Meta Ads a Belluno', desc: 'Campagne Facebook e Instagram con obiettivi chiari e report mensile.', href: '/belluno/meta-ads' },
                 { title: 'SEO locale a Belluno', desc: 'Scheda Google, sito e contenuti per farsi trovare in provincia.', href: '/belluno/seo-locale' },
-                { title: 'Sedico e Valbelluna', desc: 'Social e marketing per le attività della valle, con il caso All Fit.', href: '/belluno/valbelluna' },
+                { title: 'Feltre, Sedico e Valbelluna', desc: 'Social e marketing per le attività tra Belluno e Feltre, con il caso All Fit.', href: '/belluno/valbelluna' },
                 { title: 'Formazione AI per aziende', desc: "Workshop pratici sull'intelligenza artificiale per le PMI.", href: '/belluno/formazione-ai' },
                 { title: 'Farsi citare da ChatGPT', desc: 'GEO: essere tra le attività che ChatGPT, Perplexity e Gemini consigliano.', href: '/belluno/geo' },
               ].map(({ title, desc, href }) => (
                 <Link
                   key={href}
                   href={href}
-                  className="group flex flex-col gap-3 p-6 transition-colors duration-300 hover:bg-bg"
+                  className="group flex flex-col gap-3 p-6 pt-0 overflow-hidden transition-colors duration-300 hover:bg-bg"
                   style={{ border: '1px solid rgba(61,92,53,0.15)', background: 'var(--bg)' }}
                 >
+                  <div className="relative -mx-6 mb-3 aspect-[16/9] overflow-hidden">
+                    <Image src={`/heroes/${href.split('/').pop()}.jpg`} alt="" fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]" />
+                  </div>
                   <h3
                     className="font-display font-black italic text-ink leading-tight group-hover:text-green transition-colors duration-300"
                     style={{ fontFamily: 'var(--font-playfair)', fontSize: '1.3rem' }}
@@ -651,6 +698,7 @@ export default function BellunoPage() {
             <div className="flex flex-col">
               {[
                 { title: 'Come fare marketing per una palestra: il caso All Fit', slug: 'marketing-palestra-belluno-caso-allfit', cat: 'Caso del territorio' },
+                { title: 'Quanto costa un social media manager', slug: 'quanto-costa-social-media-manager', cat: 'Costi' },
                 { title: 'Essere sui social non è una strategia', slug: 'social-media-non-e-strategia', cat: 'Social media' },
                 { title: "Il tono di voce è l'identità che tutti dimenticano", slug: 'tono-di-voce-dimenticato', cat: 'Comunicazione' },
                 { title: 'La SEO locale vale ancora (anzi, vale di più)', slug: 'local-seo-vale-ancora', cat: 'Digital Marketing' },

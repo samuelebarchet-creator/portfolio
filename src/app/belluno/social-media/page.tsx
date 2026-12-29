@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Contact from '@/components/Contact';
+import HeroArt from '@/components/HeroArt';
 import { WarpShadow } from '@/components/ui/warp-shadow';
 
 const URL = 'https://www.samuelebarchet.com/belluno/social-media';
@@ -16,11 +17,25 @@ export const metadata: Metadata = {
     title: TITLE,
     description: 'Social media per le aziende della provincia di Belluno: prima la strategia, poi contenuti e campagne.',
     url: URL,
-    images: [{ url: '/belluno/hero.jpg', width: 1200, height: 630, alt: 'Social media a Belluno — Dolomiti' }],
+    images: [{ url: '/heroes/social-media.jpg', width: 2000, height: 1125, alt: 'Social media a Belluno' }],
   },
 };
 
+const comparison = [
+  ['Strategia e tono di voce', 'La imposto io con voi', 'La imposto io con voi'],
+  ['Piano editoriale', 'Lo scrivo io ogni mese', 'Lo scrivo io, poi lo scrivete voi con la mia revisione'],
+  ['Contenuti e pubblicazione', 'Li preparo e pubblico io, voi approvate', 'Li prepara chi in azienda gestisce i social'],
+  ['Campagne Meta Ads', 'Le gestisco io', 'Le imposto io, poi le seguiamo insieme'],
+  ['Report mensile', 'Sì', 'Sì, con indicazioni su cosa migliorare'],
+  ['Formazione del team', 'Non serve', 'Inclusa, finché il team non è autonomo'],
+  ['Adatto a', 'Chi non ha tempo o persone dedicate', 'Chi ha già qualcuno in azienda che pubblica'],
+];
+
 const faqs = [
+  {
+    q: 'Quanto costa la gestione dei social?',
+    a: 'Dipende da quanti canali seguiamo, quanti contenuti servono, se ci sono video da girare e se ci sono campagne. In Italia un freelance costa indicativamente tra 300 e 1.500 € al mese (Cronoshare, gennaio 2026); il budget pubblicitario è a parte. Dopo la prima call gratuita ricevete una proposta scritta, con attività e prezzo.',
+  },
   {
     q: 'Gestisci tu i profili o formi chi lavora in azienda?',
     a: 'Entrambe le cose. Posso gestire i social dall’inizio alla fine, oppure impostare strategia e piano editoriale e affiancare la persona che in azienda se ne occupa, finché non è autonoma.',
@@ -122,8 +137,8 @@ export default function SocialMediaBellunoPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ldJson) }} />
       <main>
         {/* ── Hero ─────────────────────────────────────────────────────────── */}
-        <section data-surface="dark" className="w-full px-8 md:px-20 pt-40 pb-24" style={{ background: 'var(--ink)' }}>
-          <div className="max-w-6xl mx-auto">
+        <section data-surface="dark" className="relative overflow-hidden w-full px-8 md:px-20 pt-40 pb-24 md:min-h-[44rem] md:flex md:items-center" style={{ background: 'var(--ink)' }}>
+          <div className="relative z-10 w-full max-w-6xl mx-auto md:pr-[38%]">
             <p className="font-condensed uppercase text-xs tracking-[0.5em] mb-6" style={label}>
               <Link href="/belluno" className="hover:underline">Belluno</Link> · Social media
             </p>
@@ -145,6 +160,7 @@ export default function SocialMediaBellunoPage() {
               </Link>
             </div>
           </div>
+          <HeroArt name="social-media" />
         </section>
 
         {/* ── Il punto di partenza ─────────────────────────────────────────── */}
@@ -196,9 +212,26 @@ export default function SocialMediaBellunoPage() {
               Gestione completa vs affiancamento: confronto
             </h3>
             <p className="text-ink-dim leading-relaxed max-w-2xl mb-8" style={{ fontFamily: 'var(--font-barlow)', fontSize: '1rem' }}>
-              Due modi di lavorare insieme, con vantaggi diversi: la scelta dipende da quanto tempo e da quante persone avete in azienda.
+              Due modi di lavorare insieme, con vantaggi diversi: la scelta dipende da quanto tempo e da quante persone avete in azienda.{' '}
+              Per farvi un&apos;idea della spesa, c&apos;è la guida{' '}
+              <Link href="/thinking/quanto-costa-social-media-manager" className="text-green underline underline-offset-2 hover:no-underline">quanto costa un social media manager</Link>.
             </p>
-            <div className="overflow-x-auto" style={{ borderTop: '1px solid rgba(61,92,53,0.15)' }}>
+            <div className="md:hidden flex flex-col gap-6">
+              {[{ name: 'Gestione completa', col: 1 }, { name: 'Affiancamento', col: 2 }].map(({ name, col }) => (
+                <div key={name} className="p-6" style={{ border: '1px solid rgba(61,92,53,0.15)', background: 'var(--bg)' }}>
+                  <h4 className="font-display font-black italic text-ink mb-3" style={{ fontFamily: 'var(--font-playfair)', fontSize: '1.4rem' }}>{name}</h4>
+                  <dl>
+                    {comparison.map((row) => (
+                      <div key={row[0]} className="py-3" style={{ borderTop: '1px solid rgba(61,92,53,0.1)', fontFamily: 'var(--font-barlow)' }}>
+                        <dt className="text-ink font-semibold">{row[0]}</dt>
+                        <dd className="text-ink-dim leading-relaxed">{row[col]}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                </div>
+              ))}
+            </div>
+            <div className="hidden md:block" style={{ borderTop: '1px solid rgba(61,92,53,0.15)' }}>
               <table className="w-full text-left" style={{ fontFamily: 'var(--font-barlow)', borderCollapse: 'collapse' }}>
                 <caption className="sr-only">Confronto tra gestione completa e affiancamento dei social media</caption>
                 <thead>
@@ -209,15 +242,7 @@ export default function SocialMediaBellunoPage() {
                   </tr>
                 </thead>
                 <tbody className="text-ink-dim" style={{ fontSize: '0.98rem' }}>
-                  {[
-                    ['Strategia e tono di voce', 'La imposto io con voi', 'La imposto io con voi'],
-                    ['Piano editoriale', 'Lo scrivo io ogni mese', 'Lo scrivo io, poi lo scrivete voi con la mia revisione'],
-                    ['Contenuti e pubblicazione', 'Li preparo e pubblico io, voi approvate', 'Li prepara chi in azienda gestisce i social'],
-                    ['Campagne Meta Ads', 'Le gestisco io', 'Le imposto io, poi le seguiamo insieme'],
-                    ['Report mensile', 'Sì', 'Sì, con indicazioni su cosa migliorare'],
-                    ['Formazione del team', 'Non serve', 'Inclusa, finché il team non è autonomo'],
-                    ['Adatto a', 'Chi non ha tempo o persone dedicate', 'Chi ha già qualcuno in azienda che pubblica'],
-                  ].map(([aspect, full, side]) => (
+                  {comparison.map(([aspect, full, side]) => (
                     <tr key={aspect} style={{ borderBottom: '1px solid rgba(61,92,53,0.1)' }}>
                       <th scope="row" className="py-4 pr-3 sm:pr-6 text-ink font-semibold align-top" style={{ fontWeight: 600 }}>{aspect}</th>
                       <td className="py-4 pr-3 sm:pr-6 align-top leading-relaxed">{full}</td>

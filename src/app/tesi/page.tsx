@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Contact from '@/components/Contact';
+import HeroArt from '@/components/HeroArt';
 
 const URL = 'https://www.samuelebarchet.com/tesi';
 const THESIS_TITLE =
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: URL },
-  openGraph: { title: TITLE, description: DESCRIPTION, url: URL, type: 'article' },
+  openGraph: { images: [{ url: '/heroes/tesi.jpg', width: 2000, height: 1125, alt: 'Tesi: Da Search a Recommendation' }], title: TITLE, description: DESCRIPTION, url: URL, type: 'article' },
 };
 
 const ldJson = {
@@ -99,8 +100,8 @@ export default function TesiPage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ldJson) }} />
       <main>
-        <section data-surface="dark" className="w-full px-8 md:px-20 pt-40 pb-24" style={{ background: 'var(--ink)' }}>
-          <div className="max-w-6xl mx-auto">
+        <section data-surface="dark" className="relative overflow-hidden w-full px-8 md:px-20 pt-40 pb-24 md:min-h-[44rem] md:flex md:items-center" style={{ background: 'var(--ink)' }}>
+          <div className="relative z-10 w-full max-w-6xl mx-auto md:pr-[38%]">
             <p className="font-condensed uppercase text-xs tracking-[0.5em] mb-6" style={label}>
               Tesi di laurea magistrale · Università IULM · 9 novembre 2026
             </p>
@@ -117,6 +118,7 @@ export default function TesiPage() {
               Laurea magistrale in Marketing, Consumi e Comunicazione, curriculum Digital Marketing Management · 97 pagine
             </p>
           </div>
+          <HeroArt name="tesi" />
         </section>
 
         <section className="w-full px-8 md:px-20 py-24" style={{ borderBottom: '1px solid rgba(61,92,53,0.1)' }}>

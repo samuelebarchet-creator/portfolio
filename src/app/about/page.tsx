@@ -8,11 +8,11 @@ import Contact from '@/components/Contact';
 import { about } from '@/lib/about';
 
 export const metadata: Metadata = {
-  title: 'Samuele Barchet — Brand & Digital Strategist Freelance',
-  description: 'Brand & Digital Strategist freelance. Dalla provincia di Belluno al mondo del marketing digitale: la mia storia, i miei valori e il mio approccio.',
+  title: 'Chi è Samuele Barchet — Consulente marketing e social media',
+  description: 'Samuele Barchet è un consulente marketing e social media freelance tra Belluno e Milano. Di cosa si occupa, con chi lavora, studi, tesi e recensioni.',
   alternates: { canonical: 'https://www.samuelebarchet.com/about' },
   openGraph: {
-    title: 'Samuele Barchet — Brand & Digital Strategist Freelance',
+    title: 'Chi è Samuele Barchet — Consulente marketing e social media',
     description: 'Brand & Digital Strategist freelance. Dalla provincia di Belluno al mondo del marketing digitale.',
     url: 'https://www.samuelebarchet.com/about',
     images: [{ url: '/about/samuele.jpg', width: 1200, height: 630, alt: 'Samuele Barchet' }],
@@ -24,8 +24,8 @@ const ldJson = {
   "@type": "ProfilePage",
   "@id": "https://www.samuelebarchet.com/about",
   "url": "https://www.samuelebarchet.com/about",
-  "name": "Samuele Barchet — Brand & Digital Strategist Freelance",
-  "dateModified": "2026-06-14",
+  "name": "Chi è Samuele Barchet — Consulente marketing e social media",
+  "dateModified": "2026-12-29",
   "mainEntity": {
     "@type": "Person",
     "@id": "https://www.samuelebarchet.com/#person",
@@ -71,6 +71,15 @@ const bioChapters: { label: string; paragraphs: ReactNode[] }[] = [
       <>Oggi aiuto brand e organizzazioni a costruire una <B>presenza digitale più chiara, coerente e strategica</B>.<br />Il mio lavoro parte sempre da una domanda semplice: <B>perché qualcuno dovrebbe scegliere proprio voi?</B><br />Scopri come attraverso i <Link href="/servizi" className="text-green underline underline-offset-2 hover:no-underline">servizi che offro</Link>.</>,
     ],
   },
+];
+
+/* Risposta rapida per chi arriva cercando il nome. */
+const facts: { label: string; value: ReactNode }[] = [
+  { label: 'Cosa faccio', value: <>Strategia, social media, campagne Meta Ads e visibilità nelle risposte delle AI (GEO), per PMI, attività locali e associazioni.</> },
+  { label: 'Con chi lavoro', value: <><Link href="/projects/allfit" className="text-green underline underline-offset-2 hover:no-underline">All Fit</Link> (marketing manager esterno da gennaio 2027) e <Link href="/projects/giamper" className="text-green underline underline-offset-2 hover:no-underline">Giamper</Link>. In tutto ho seguito <Link href="/lavori" className="text-green underline underline-offset-2 hover:no-underline">9 brand</Link>.</> },
+  { label: 'Dove', value: <>Sede a Sedico (<Link href="/belluno" className="text-green underline underline-offset-2 hover:no-underline">Belluno</Link>) e base a <Link href="/milano" className="text-green underline underline-offset-2 hover:no-underline">Milano</Link>. Di persona o da remoto.</> },
+  { label: 'Studi', value: <>Laurea magistrale in Marketing allo IULM, con una <Link href="/tesi" className="text-green underline underline-offset-2 hover:no-underline">tesi su come le AI scelgono i brand</Link>. Laurea in Comunicazione a Padova.</> },
+  { label: 'Cosa dicono di me', value: <><a href="https://share.google/sm25s24Rkq3Er80Jb" target="_blank" rel="noopener noreferrer" className="text-green underline underline-offset-2 hover:no-underline">Recensioni su Google</a> e <a href="https://www.linkedin.com/in/samuele-barchet-3ba80a1ba/" target="_blank" rel="noopener noreferrer" className="text-green underline underline-offset-2 hover:no-underline">profilo LinkedIn</a>.</> },
 ];
 
 const philosophy = [
@@ -180,6 +189,29 @@ export default function AboutPage() {
               </p>
             </blockquote>
           </div>
+        </div>
+      </section>
+
+      {/* ── In breve ───────────────────────────────────────────────────────── */}
+      <section className="w-full px-8 md:px-20 pb-24">
+        <div className="max-w-6xl mx-auto">
+          <h2
+            className="font-display font-black italic text-ink leading-tight mb-4"
+            style={{ fontFamily: 'var(--font-playfair)', fontSize: 'clamp(1.8rem, 3.5vw, 3rem)', letterSpacing: '-0.02em' }}
+          >
+            In breve
+          </h2>
+          <p className="text-ink-dim leading-relaxed max-w-2xl mb-10" style={{ fontFamily: 'var(--font-barlow)', fontSize: '1.05rem' }}>
+            Samuele Barchet è un consulente marketing e social media freelance che lavora tra Belluno e Milano.
+          </p>
+          <dl style={{ borderTop: '1px solid rgba(61,92,53,0.15)' }}>
+            {facts.map(({ label, value }) => (
+              <div key={label} className="py-5 grid grid-cols-1 md:grid-cols-[14rem_1fr] gap-1 md:gap-10" style={{ borderBottom: '1px solid rgba(61,92,53,0.15)' }}>
+                <dt className="font-display font-black italic text-ink" style={{ fontFamily: 'var(--font-playfair)', fontSize: '1.15rem' }}>{label}</dt>
+                <dd className="text-ink-dim leading-relaxed" style={{ fontFamily: 'var(--font-barlow)', fontSize: '1.05rem' }}>{value}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
       </section>
 

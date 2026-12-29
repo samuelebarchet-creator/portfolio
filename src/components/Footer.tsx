@@ -18,7 +18,7 @@ const bellunoLinks = [
   { label: 'Social media manager', href: '/belluno/social-media' },
   { label: 'Meta Ads', href: '/belluno/meta-ads' },
   { label: 'SEO locale', href: '/belluno/seo-locale' },
-  { label: 'Sedico e Valbelluna', href: '/belluno/valbelluna' },
+  { label: 'Feltre, Sedico e Valbelluna', href: '/belluno/valbelluna' },
   { label: 'Formazione AI', href: '/belluno/formazione-ai' },
   { label: 'Farsi citare da ChatGPT', href: '/belluno/geo' },
 ];

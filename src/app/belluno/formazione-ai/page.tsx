@@ -3,6 +3,7 @@ import LocalServicePage, { type LocalServiceContent } from '@/components/LocalSe
 
 const content: LocalServiceContent = {
   path: '/belluno/formazione-ai',
+  art: 'formazione-ai',
   title: 'Formazione AI per aziende a Belluno — Samuele Barchet',
   description:
     'Formazione sull’intelligenza artificiale per aziende e PMI di Belluno: workshop pratici su AI e marketing, sui vostri processi reali, in aula o da remoto.',
@@ -61,7 +62,7 @@ export const metadata: Metadata = {
   title: content.title,
   description: content.description,
   alternates: { canonical: `https://www.samuelebarchet.com${content.path}` },
-  openGraph: { title: content.title, description: content.description, url: `https://www.samuelebarchet.com${content.path}` },
+  openGraph: { images: [{ url: '/heroes/formazione-ai.jpg', width: 2000, height: 1125, alt: 'Formazione AI a Belluno' }], title: content.title, description: content.description, url: `https://www.samuelebarchet.com${content.path}` },
 };
 
 export default function Page() {

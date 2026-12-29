@@ -4,6 +4,7 @@ import LocalServicePage, { type LocalServiceContent } from '@/components/LocalSe
 
 const content: LocalServiceContent = {
   path: '/belluno/meta-ads',
+  art: 'meta-ads',
   updated: '2026-12-29',
   title: 'Meta Ads a Belluno: campagne Facebook e Instagram',
   description:
@@ -75,7 +76,7 @@ export const metadata: Metadata = {
   title: content.title,
   description: content.description,
   alternates: { canonical: `https://www.samuelebarchet.com${content.path}` },
-  openGraph: { title: content.title, description: content.description, url: `https://www.samuelebarchet.com${content.path}` },
+  openGraph: { images: [{ url: '/heroes/meta-ads.jpg', width: 2000, height: 1125, alt: 'Meta Ads a Belluno' }], title: content.title, description: content.description, url: `https://www.samuelebarchet.com${content.path}` },
 };
 
 export default function Page() {

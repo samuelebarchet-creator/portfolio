@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Contact from '@/components/Contact';
+import HeroArt from '@/components/HeroArt';
 import { WarpShadow } from '@/components/ui/warp-shadow';
 
 export const metadata: Metadata = {
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
     "Consulente GEO (Generative Engine Optimization) a Belluno e in Veneto: rendo la tua azienda più citabile nelle risposte di ChatGPT, Perplexity e Gemini.",
   alternates: { canonical: 'https://www.samuelebarchet.com/belluno/geo' },
   openGraph: {
+    images: [{ url: '/heroes/geo.jpg', width: 2000, height: 1125, alt: 'GEO a Belluno' }],
     title: 'Farsi citare da ChatGPT: GEO a Belluno e in Veneto',
     description: 'Esperto GEO e ChatGPT per aziende a Belluno. Ottimizzo la visibilità nelle risposte dei motori AI.',
     url: 'https://www.samuelebarchet.com/belluno/geo',
@@ -71,8 +73,8 @@ export default function GeoBellunoPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ldJson) }} />
       <main>
         {/* ── Hero — testo su ink ──────────────────────────────────────────── */}
-        <section data-surface="dark" className="w-full px-8 md:px-20 pt-40 pb-24" style={{ background: 'var(--ink)' }}>
-          <div className="max-w-6xl mx-auto">
+        <section data-surface="dark" className="relative overflow-hidden w-full px-8 md:px-20 pt-40 pb-24 md:min-h-[44rem] md:flex md:items-center" style={{ background: 'var(--ink)' }}>
+          <div className="relative z-10 w-full max-w-6xl mx-auto md:pr-[38%]">
             <p
               className="font-condensed uppercase text-xs tracking-[0.5em] mb-6"
               style={{ fontFamily: 'var(--font-barlow-condensed)', color: 'var(--orange-text)', fontWeight: 'bold' }}
@@ -122,6 +124,7 @@ export default function GeoBellunoPage() {
               </a>
             </div>
           </div>
+          <HeroArt name="geo" />
         </section>
 
         {/* ── Cosa è la GEO ────────────────────────────────────────────────── */}

@@ -23,13 +23,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     { url: BASE,                    lastModified: new Date('2026-12-29'), changeFrequency: 'monthly', priority: 1.0 },
-    { url: `${BASE}/about`,         lastModified: new Date('2026-06-15'), changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${BASE}/about`,         lastModified: new Date('2026-12-29'), changeFrequency: 'monthly', priority: 0.9 },
     { url: `${BASE}/servizi`,       lastModified: new Date('2026-12-29'), changeFrequency: 'monthly', priority: 0.9 },
     { url: `${BASE}/belluno`,       lastModified: new Date('2026-12-29'), changeFrequency: 'monthly', priority: 0.9 },
     { url: `${BASE}/tesi`,          lastModified: new Date('2026-12-29'), changeFrequency: 'yearly', priority: 0.7 },
     { url: `${BASE}/milano`,        lastModified: new Date('2026-11-12'), changeFrequency: 'monthly', priority: 0.75 },
     { url: `${BASE}/belluno/meta-ads`,     lastModified: new Date('2026-12-29'), changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${BASE}/belluno/seo-locale`,   lastModified: new Date('2026-11-12'), changeFrequency: 'monthly', priority: 0.75 },
+    { url: `${BASE}/belluno/seo-locale`,   lastModified: new Date('2026-12-29'), changeFrequency: 'monthly', priority: 0.75 },
     { url: `${BASE}/belluno/formazione-ai`, lastModified: new Date('2026-11-12'), changeFrequency: 'monthly', priority: 0.75 },
     { url: `${BASE}/belluno/valbelluna`,   lastModified: new Date('2026-12-29'), changeFrequency: 'monthly', priority: 0.75 },
     { url: `${BASE}/belluno/social-media`, lastModified: new Date('2026-12-29'), changeFrequency: 'monthly', priority: 0.85 },

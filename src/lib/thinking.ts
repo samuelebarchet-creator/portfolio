@@ -51,6 +51,64 @@ Il principio vale oltre il fitness, per qualunque business locale: **decidi prim
 Il progetto completo è nel [case study All Fit](/projects/allfit). Se hai un'attività nel bellunese e vuoi impostare i social con la stessa logica, ecco come lavoro sui [social media a Belluno](/belluno/social-media).`,
   },
   {
+    slug: 'quanto-costa-social-media-manager',
+    title: 'Quanto costa un social media manager: prezzi e cosa incide',
+    excerpt:
+      'Un freelance costa indicativamente tra 300 e 1.500 € al mese, un\'agenzia da circa 2.000 €. La cifra però dice poco se non si sa cosa include. Ecco cosa fa salire o scendere il prezzo e come leggere un preventivo.',
+    metaDescription: 'Quanto costa un social media manager al mese: prezzi indicativi di freelance e agenzie, cosa fa cambiare la cifra e quali domande fare prima di firmare.',
+    category: 'Social Media',
+    readTime: '4 min',
+    date: '2026-12-29',
+    content: `In Italia un social media manager freelance costa indicativamente **tra 300 e 1.500 € al mese**, mentre un'agenzia parte da circa 2.000 €. Sono i valori pubblicati da [Cronoshare](https://www.cronoshare.it/quanto-costa/social-media-manager) a gennaio 2026.
+
+È un'indicazione, non un listino: arriva da una piattaforma di preventivi, non da un'indagine statistica. E la forchetta è larga perché con lo stesso nome si vendono lavori molto diversi.
+
+## Cosa fa cambiare il prezzo
+
+- **Quanti canali.** Instagram e Facebook possono condividere buona parte dei contenuti. LinkedIn o TikTok quasi mai: chiedono un lavoro a parte.
+- **Chi produce foto e video.** Usare materiale vostro costa meno. Se servono riprese in sede e montaggio, il tempo cresce in fretta.
+- **La strategia.** Pubblicare tre post a settimana è un lavoro. Decidere cosa dire, a chi e perché è un altro, e viene prima.
+- **Le campagne.** Gestire Meta Ads richiede ore in più ogni mese. Il budget che va a Facebook e Instagram è sempre separato dal compenso.
+- **Commenti e messaggi.** Rispondere ogni giorno al posto vostro è un impegno costante: va concordato, non dato per scontato.
+
+## Freelance, agenzia o persona interna?
+
+**Freelance**: parlate con chi fa il lavoro e la spesa è di solito più bassa. Il limite è il tempo: una persona sola non copre grandi volumi.
+
+**Agenzia**: ha più figure insieme, utili se servono video, grafica, sito e campagne in quantità. Costa di più e spesso il referente non è chi esegue.
+
+**Persona interna**: conosce l'azienda meglio di tutti. Conviene se i social occupano davvero buona parte della settimana, oppure affiancata da un consulente per i primi mesi.
+
+## Quanto dovrebbe spendere una piccola attività?
+
+Dipende da quanto vale per voi un cliente. Fate un conto semplice: se un cliente nuovo vi lascia 200 € di margine e spendete 600 € al mese, ve ne servono tre in più ogni mese solo per andare in pari.
+
+Se tre clienti sono realistici, ha senso parlarne. Se non lo sono, meglio iniziare da qualcosa di più piccolo: la scheda Google in ordine, qualche ora di impostazione, un piano che pubblicate voi. Ne parlo nella pagina sulla [SEO locale](/belluno/seo-locale).
+
+## Sei domande da fare prima di firmare
+
+- Quanti contenuti sono inclusi ogni mese, e di che tipo?
+- Chi fa foto e video?
+- Il budget pubblicitario è compreso o a parte?
+- Chi risponde a commenti e messaggi?
+- Che report riceviamo, e con quali numeri?
+- Se smettiamo, profili, foto e accessi restano a noi?
+
+L'ultima è quella che si dimentica più spesso. La risposta deve essere sì.
+
+## Quando un prezzo è troppo basso
+
+Se la cifra è molto sotto la media, fate il conto delle ore. Pochi euro al giorno non bastano per capire la vostra attività: di solito comprano grafiche generiche che potrebbero stare sulla pagina di chiunque. Una presenza così c'è, [ma non è una strategia](/thinking/social-media-non-e-strategia).
+
+## Come faccio io
+
+Si parte da una call gratuita di 30 minuti. Poi vi mando una proposta scritta: cosa fare, in che ordine, con che tempi e a che prezzo. Potete scegliere fra gestione completa e affiancamento di chi in azienda segue già i social. Trovate il confronto nella pagina [social media manager a Belluno](/belluno/social-media).
+
+## Fonti
+
+- [Quanto costa un Social Media Manager?](https://www.cronoshare.it/quanto-costa/social-media-manager), Cronoshare (9 gennaio 2026)`,
+  },
+  {
     slug: 'social-media-ecommerce-locale-caso-3daxis',
     title: 'Social media per un e-commerce locale: il caso 3D Axis',
     excerpt:

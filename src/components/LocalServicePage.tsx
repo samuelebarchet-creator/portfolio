@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import type { ReactNode } from 'react';
 import Contact from '@/components/Contact';
+import HeroArt, { type HeroArtName } from '@/components/HeroArt';
 import { WarpShadow } from '@/components/ui/warp-shadow';
 
 /* Shared layout for the local service pages (/belluno/*). Each page passes its own
@@ -14,6 +15,8 @@ export type CaseCard = { name: string; tag: string; desc: string; href: string }
 
 export type LocalServiceContent = {
   path: string;
+  /** Illustrazione della testata. */
+  art: HeroArtName;
   /** Data reale dell'ultima modifica ai contenuti (ISO). */
   updated?: string;
   title: string;
@@ -96,8 +99,8 @@ export default function LocalServicePage({ content: c }: { content: LocalService
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(buildLocalServiceLd(c)) }} />
       <main>
         {/* Hero */}
-        <section data-surface="dark" className="w-full px-8 md:px-20 pt-40 pb-24" style={{ background: 'var(--ink)' }}>
-          <div className="max-w-6xl mx-auto">
+        <section data-surface="dark" className="relative overflow-hidden w-full px-8 md:px-20 pt-40 pb-24 md:min-h-[44rem] md:flex md:items-center" style={{ background: 'var(--ink)' }}>
+          <div className="relative z-10 w-full max-w-6xl mx-auto md:pr-[38%]">
             <p className="font-condensed uppercase text-xs tracking-[0.5em] mb-6" style={label}>
               <Link href="/belluno" className="hover:underline">Belluno</Link> · {c.eyebrow}
             </p>
@@ -121,6 +124,7 @@ export default function LocalServicePage({ content: c }: { content: LocalService
               )}
             </div>
           </div>
+          <HeroArt name={c.art} />
         </section>
 
         {/* Intro */}

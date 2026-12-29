@@ -4,18 +4,19 @@ import LocalServicePage, { type LocalServiceContent } from '@/components/LocalSe
 
 const content: LocalServiceContent = {
   path: '/belluno/valbelluna',
+  art: 'valbelluna',
   updated: '2026-12-29',
-  title: 'Social media e marketing a Sedico e in Valbelluna',
+  title: 'Social media manager a Feltre, Sedico e in Valbelluna',
   description:
-    'Social media, comunicazione e campagne per aziende e attività di Sedico, Santa Giustina, Borgo Valbelluna e Limana. Un consulente che lavora in Valbelluna.',
-  breadcrumb: 'Social media e marketing in Valbelluna',
+    'Social media manager e consulente marketing per attività di Feltre, Sedico, Santa Giustina, Borgo Valbelluna e Limana. Lavoro da Sedico, anche di persona.',
+  breadcrumb: 'Social media e marketing a Feltre e in Valbelluna',
   serviceType: ['Social Media Management', 'Comunicazione aziendale', 'Meta Ads'],
-  about: ['Social media manager Sedico', 'Marketing Valbelluna', 'Consulente marketing Sedico', 'Comunicazione Borgo Valbelluna'],
-  mentions: ['Sedico', 'Santa Giustina', 'Borgo Valbelluna', 'Limana', 'Trichiana', 'All Fit', 'Valbelluna'],
-  eyebrow: 'Valbelluna',
-  h1: 'Social media e marketing in Valbelluna',
+  about: ['Social media manager Sedico', 'Social media manager Feltre', 'Consulente marketing Feltre', 'Marketing Valbelluna', 'Consulente marketing Sedico', 'Comunicazione Borgo Valbelluna'],
+  mentions: ['Feltre', 'Sedico', 'Santa Giustina', 'Borgo Valbelluna', 'Limana', 'Trichiana', 'All Fit', 'Valbelluna'],
+  eyebrow: 'Feltre · Sedico · Valbelluna',
+  h1: 'Social media e marketing a Feltre e in Valbelluna',
   lead:
-    'Lavoro da Sedico con aziende e attività della Valbelluna: social media, comunicazione e campagne per farsi conoscere da chi vive tra Belluno e Feltre.',
+    'Sono un social media manager e consulente marketing con sede a Sedico, a metà strada tra Belluno e Feltre: social, comunicazione e campagne per farsi conoscere da chi vive qui.',
   secondaryCta: { label: 'Il caso All Fit', href: '/thinking/marketing-palestra-belluno-caso-allfit' },
   intro: {
     h2: 'Un consulente di qui, per le attività di qui',
@@ -36,7 +37,7 @@ const content: LocalServiceContent = {
       { title: 'Contenuti con volti veri', body: 'Titolari, staff e clienti riconoscibili funzionano meglio di qualsiasi immagine da catalogo, soprattutto in un territorio piccolo.' },
       { title: 'Comunicazione anche fuori dai social', body: 'Volantini, insegne, mezzi pubblici: lo stesso messaggio adattato a ogni formato, non la stessa grafica ingrandita.' },
     ],
-    note: <>Mi muovo in tutta la valle: Sedico, Santa Giustina, Borgo Valbelluna (Trichiana, Mel, Lentiai) e Limana, oltre a Belluno e Feltre.</>,
+    note: <>Mi muovo in tutta la valle: Feltre, Santa Giustina, Sedico, Borgo Valbelluna (Trichiana, Mel, Lentiai) e Limana, oltre a Belluno.</>,
   },
   proof: {
     h2: 'Un caso della valle: All Fit',
@@ -56,6 +57,7 @@ const content: LocalServiceContent = {
     ],
   },
   faqs: [
+    { q: 'Lavori anche a Feltre e nel Feltrino?', a: 'Sì. Parto da Sedico, quindi a Feltre posso venire di persona per le sessioni strategiche, le riprese e gli incontri con il team. Se la vostra attività serve sia Feltre sia Belluno, le campagne si possono impostare con messaggi diversi per le due zone.' },
     { q: 'Ci possiamo incontrare di persona?', a: 'Sì: lavoro da Sedico, quindi in Valbelluna ci si vede facilmente per le sessioni strategiche. Il lavoro di ogni giorno si fa anche da remoto.' },
     { q: 'Lavori anche con attività molto piccole?', a: 'Sì. Per un negozio o un’attività di servizio spesso basta impostare bene strategia e piano editoriale, e poi affiancare chi pubblica.' },
     { q: 'Fai anche campagne a pagamento solo sulla valle?', a: 'Sì: le campagne Meta si possono limitare a pochi comuni o a un raggio preciso, così il budget arriva solo a chi può davvero diventare cliente.' },
@@ -70,7 +72,7 @@ export const metadata: Metadata = {
   title: content.title,
   description: content.description,
   alternates: { canonical: `https://www.samuelebarchet.com${content.path}` },
-  openGraph: { title: content.title, description: content.description, url: `https://www.samuelebarchet.com${content.path}` },
+  openGraph: { images: [{ url: '/heroes/valbelluna.jpg', width: 2000, height: 1125, alt: 'Social media a Feltre e in Valbelluna' }], title: content.title, description: content.description, url: `https://www.samuelebarchet.com${content.path}` },
 };
 
 export default function Page() {

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Contact from '@/components/Contact';
+import HeroArt from '@/components/HeroArt';
 import { WarpShadow } from '@/components/ui/warp-shadow';
 
 export const metadata: Metadata = {
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
     "Automazioni AI per PMI a Belluno: workflow, agenti AI e processi automatizzati per far risparmiare tempo alle aziende del territorio bellunese.",
   alternates: { canonical: 'https://www.samuelebarchet.com/belluno/automazioni-ai' },
   openGraph: {
+    images: [{ url: '/heroes/automazioni-ai.jpg', width: 2000, height: 1125, alt: 'Automazioni AI a Belluno' }],
     title: 'Automazioni AI per PMI a Belluno — Samuele Barchet',
     description: 'Workflow e agenti AI per automatizzare i processi delle PMI a Belluno.',
     url: 'https://www.samuelebarchet.com/belluno/automazioni-ai',
@@ -88,8 +90,8 @@ export default function AutomazioniAIBellunoPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ldJson) }} />
       <main>
         {/* ── Hero — testo su ink ──────────────────────────────────────────── */}
-        <section data-surface="dark" className="w-full px-8 md:px-20 pt-40 pb-24" style={{ background: 'var(--ink)' }}>
-          <div className="max-w-6xl mx-auto">
+        <section data-surface="dark" className="relative overflow-hidden w-full px-8 md:px-20 pt-40 pb-24 md:min-h-[44rem] md:flex md:items-center" style={{ background: 'var(--ink)' }}>
+          <div className="relative z-10 w-full max-w-6xl mx-auto md:pr-[38%]">
             <p
               className="font-condensed uppercase text-xs tracking-[0.5em] mb-6"
               style={{ fontFamily: 'var(--font-barlow-condensed)', color: 'var(--orange-text)', fontWeight: 'bold' }}
@@ -130,6 +132,7 @@ export default function AutomazioniAIBellunoPage() {
               </Link>
             </div>
           </div>
+          <HeroArt name="automazioni-ai" />
         </section>
 
         {/* ── Perché serve ─────────────────────────────────────────────────── */}

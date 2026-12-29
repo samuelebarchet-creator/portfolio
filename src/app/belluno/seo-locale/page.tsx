@@ -4,17 +4,19 @@ import LocalServicePage, { type LocalServiceContent } from '@/components/LocalSe
 
 const content: LocalServiceContent = {
   path: '/belluno/seo-locale',
-  title: 'SEO locale a Belluno: farsi trovare su Google',
+  art: 'seo-locale',
+  updated: '2026-12-29',
+  title: 'Consulente SEO locale a Belluno: farsi trovare su Google',
   description:
-    'SEO locale a Belluno: scheda Google Business, sito e contenuti per farsi trovare da chi cerca un’attività come la vostra in provincia. Consulenza per PMI e professionisti.',
+    'Consulente SEO a Belluno: scheda Google, sito e contenuti per farsi trovare da chi cerca un’attività come la vostra in provincia. Per PMI e professionisti.',
   breadcrumb: 'SEO locale a Belluno',
   serviceType: ['SEO locale', 'Google Business Profile', 'Ottimizzazione sito web'],
-  about: ['SEO locale Belluno', 'Posizionamento su Google Belluno', 'Google Business Profile Belluno'],
+  about: ['SEO locale Belluno', 'Consulente SEO Belluno', 'Posizionamento su Google Belluno', 'Google Business Profile Belluno'],
   mentions: ['Google Business Profile', 'Google Search Console', 'Recensioni Google', 'ChatGPT', 'Provincia di Belluno'],
   eyebrow: 'SEO locale',
   h1: 'SEO locale a Belluno',
   lead:
-    'Quando qualcuno cerca "vicino a me" o il nome del proprio comune, Google sceglie poche attività. Vi aiuto a essere tra quelle: scheda Google, sito e contenuti pensati per la provincia.',
+    'Quando qualcuno cerca "vicino a me" o il nome del proprio comune, Google sceglie poche attività. Come consulente SEO vi aiuto a essere tra quelle: scheda Google, sito e contenuti pensati per la provincia.',
   secondaryCta: { label: 'La SEO locale vale ancora', href: '/thinking/local-seo-vale-ancora' },
   intro: {
     h2: 'Per un’attività locale, Google è ancora la prima vetrina',
@@ -76,7 +78,7 @@ export const metadata: Metadata = {
   title: content.title,
   description: content.description,
   alternates: { canonical: `https://www.samuelebarchet.com${content.path}` },
-  openGraph: { title: content.title, description: content.description, url: `https://www.samuelebarchet.com${content.path}` },
+  openGraph: { images: [{ url: '/heroes/seo-locale.jpg', width: 2000, height: 1125, alt: 'SEO locale a Belluno' }], title: content.title, description: content.description, url: `https://www.samuelebarchet.com${content.path}` },
 };
 
 export default function Page() {
